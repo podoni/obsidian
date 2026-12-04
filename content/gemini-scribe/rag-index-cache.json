@@ -1,0 +1,41 @@
+{
+  "version": "1.0",
+  "storeName": "fileSearchStores/obsidianpodonivalut-0s50ewucts8t",
+  "lastSync": 1796345303146,
+  "files": {
+    "999.Setting/999.001.Template/Default Template.md": {
+      "contentHash": "cddc4d4e1fea2d7fd0199b881e9c29f49ad012ad35f74bdbe19f22f2525cb871",
+      "lastIndexed": 1796342993147
+    },
+    "클로드에서 추천하는 AI활용방법.md": {
+      "contentHash": "d77cb6c9a30d08e2eb13633aa034977f48a86dc5594345769bfd50974f0f3d15",
+      "lastIndexed": 1796342993489
+    },
+    "제미나이에서 추천하는 AI활용방법.md": {
+      "contentHash": "86ff2ee52af6cadc32740e23c50f206e6a623e9b54fc6396505f8d914bd044db",
+      "lastIndexed": 1796342993986
+    },
+    "ChatGpt에서 추천하는 AI활용방법.md": {
+      "contentHash": "8bbecad8f4aff54143955824929bb1c8445264ba3fa130e9431e00e8084588f4",
+      "lastIndexed": 1796342994187
+    },
+    "무료AI도구.md": {
+      "contentHash": "4d2b6c68fa2bd48465f8b41148829a82f1d61b349ac1a69bde8a083389c5475d",
+      "lastIndexed": 1796342994322
+    },
+    "000.AI 활용.md": {
+      "contentHash": "5b88398ed69973e96515e036f8c20a25a599bd50c5a08559e5f9177620ffc5ab",
+      "lastIndexed": 1796342999079
+    },
+    "Obsidian 활용 방안 검토.md": {
+      "contentHash": "56aa7c04b027dcef97400a3ca55f0932d21e8367d83f1c170b4eadbde5739170",
+      "lastIndexed": 1796345303146
+    },
+    "000.InBox/Untitled.md": {
+      "contentHash": "8bb77448a6622349b437aea572b651f4b86e7cffda646bd5a3067882763f9ba9",
+      "lastIndexed": 1796344059580
+    }
+  },
+  "indexingInProgress": false,
+  "lastIndexedFile": "000.AI 활용.md"
+}
