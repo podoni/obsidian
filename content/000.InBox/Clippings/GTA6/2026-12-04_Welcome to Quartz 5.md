@@ -1,13 +1,14 @@
 ---
-title: "Welcome to Quartz 5"
-source: "https://quartz.jzhao.xyz/"
+title: Welcome to Quartz 5
+source: https://quartz.jzhao.xyz/
 author:
 published: 2026-12-01
 created: 2026-12-04
-description: "Quartz is a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites."
+description: Quartz is a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites.
 tags:
-  - "clippings"
-  - "GTA6"
+  - clippings
+  - GTA6
+publish: true
 ---
 Quartz is a fast, batteries-included static-site generator that transforms Markdown content into fully functional websites. Thousands of students, developers, and teachers are [already using Quartz](https://quartz.jzhao.xyz/showcase) to publish personal notes, websites, and [digital gardens](https://jzhao.xyz/posts/networked-thought) to the web.
 
