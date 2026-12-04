@@ -15,4 +15,4 @@ quartz/cli/tui/dist/
 content/.obsidian/
 content/.vault-operator/
 content/.trash/
-content/**/.git/
+content/*/.git/
