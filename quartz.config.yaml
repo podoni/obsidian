@@ -110,7 +110,10 @@ plugins:
   - source: "@quartz-themes/core"
     enabled: true
     options:
-      theme: default
+      # theme: default
+      theme: minimal
+      # theme: Encore
+      # theme: Typewriter
       mode: both
   - source: "@quartz-community/explicit-publish"
     enabled: true
