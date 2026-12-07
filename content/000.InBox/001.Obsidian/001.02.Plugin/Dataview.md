@@ -1,0 +1,10 @@
+---
+title: Dataview
+tags:
+  - plugin
+  - obsidian
+publish: true
+---
+# Dataview
+
+옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인
