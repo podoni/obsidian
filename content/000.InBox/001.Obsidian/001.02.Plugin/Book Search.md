@@ -3,7 +3,7 @@ title: Book Search
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Book Search
 

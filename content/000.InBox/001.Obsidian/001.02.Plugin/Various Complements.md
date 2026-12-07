@@ -3,7 +3,7 @@ title: Various Complements
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Various Complements
 

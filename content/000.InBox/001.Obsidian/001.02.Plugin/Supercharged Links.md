@@ -3,7 +3,7 @@ title: Supercharged Links
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Supercharged Links
 

@@ -3,7 +3,7 @@ title: Translate
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Translate
 

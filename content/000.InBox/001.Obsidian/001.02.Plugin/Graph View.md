@@ -3,7 +3,7 @@ title: Graph View
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Graph View
 

@@ -3,7 +3,7 @@ title: Graph Analysis
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Graph Analysis
 

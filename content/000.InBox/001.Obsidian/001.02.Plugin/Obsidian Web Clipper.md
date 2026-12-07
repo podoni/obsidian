@@ -3,7 +3,7 @@ title: Obsidian Web Clipper
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Obsidian Web Clipper
 

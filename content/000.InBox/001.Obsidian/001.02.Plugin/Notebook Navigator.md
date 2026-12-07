@@ -3,7 +3,7 @@ title: Notebook Navigator
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Notebook Navigator
 

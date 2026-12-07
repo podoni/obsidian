@@ -3,7 +3,7 @@ title: Spaced Repetition
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Spaced Repetition
 

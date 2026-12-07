@@ -3,7 +3,7 @@ title: Remotely Save & Sync
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Remotely Save & Sync
 

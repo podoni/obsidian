@@ -3,7 +3,7 @@ title: Note Refactor
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Note Refactor
 

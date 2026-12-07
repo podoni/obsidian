@@ -3,7 +3,7 @@ title: Minimal Theme Setting
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Minimal Theme Setting
 

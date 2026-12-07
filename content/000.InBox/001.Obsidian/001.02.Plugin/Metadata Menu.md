@@ -3,7 +3,7 @@ title: Metadata Menu
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Metadata Menu
 

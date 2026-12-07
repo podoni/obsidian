@@ -3,7 +3,7 @@ title: Periodic Notes
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Periodic Notes
 

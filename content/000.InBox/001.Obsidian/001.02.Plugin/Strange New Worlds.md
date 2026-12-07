@@ -3,7 +3,7 @@ title: Strange New Worlds
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Strange New Worlds
 

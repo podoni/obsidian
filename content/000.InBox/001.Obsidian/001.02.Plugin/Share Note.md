@@ -3,7 +3,7 @@ title: Share Note
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Share Note
 

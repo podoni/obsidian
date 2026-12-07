@@ -3,7 +3,7 @@ title: Calendar
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Calendar
 

@@ -3,7 +3,7 @@ title: Projects
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Projects
 

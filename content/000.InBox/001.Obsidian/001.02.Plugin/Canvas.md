@@ -3,7 +3,7 @@ title: Canvas
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Canvas
 

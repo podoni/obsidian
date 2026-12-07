@@ -3,7 +3,7 @@ title: Importer
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Importer
 

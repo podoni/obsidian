@@ -3,7 +3,7 @@ title: Workspaces Plus
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Workspaces Plus
 

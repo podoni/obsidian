@@ -3,7 +3,7 @@ title: Smart Connections
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Smart Connections
 

@@ -3,7 +3,7 @@ title: Style Setting
 tags:
   - plugin
   - obsidian
-"publish:": true
+publish: false
 ---
 # Style Setting
 

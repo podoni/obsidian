@@ -3,7 +3,7 @@ title: Highlightr
 tags:
   - plugin
   - obsidian
-publish: true
+publish: false
 ---
 # Highlightr
 
