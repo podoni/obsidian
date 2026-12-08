@@ -52,15 +52,15 @@ generation_complete: true
 
 ## 출처 언급
 
-- "- [[Outliner]]: 글머리 기호를 자유롭게 편집 가능" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
-- "- [[Templater]]: 문서 서식을 미리 만들어 효율성 극대화" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
-- "- [[Dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
-- "- [[Omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
-- "- [[Excalidraw]]: 그림과 도형을 이용한 비주얼 노트테이킹" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/outliner]]: 글머리 기호를 자유롭게 편집 가능" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/templater]]: 문서 서식을 미리 만들어 효율성 극대화" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/excalidraw]]: 그림과 도형을 이용한 비주얼 노트테이킹" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "- [[Obsidian Web Clipper]] ([공식 크롬 확장 프로그램 설치하기](https://obsidian.md/clipper)): 웹 페이지 클리핑의 정석 #플러그인은아니긴함" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "- [[Minimal Theme Setting]]: 옵시디언 CEO가 만든 미니멀 테마" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "- [[Smart Connections]]: AI 기반 추천으로 노트 간 연결성을 높이기" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
-- "- [[BRAT]]: 미출시 플러그인을 빠르게 설치하고 실험하기" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/brat]]: 미출시 플러그인을 빠르게 설치하고 실험하기" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "옵시디언 고수가 알려주는 필수 플러그인 모음✨" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "옵시디언을 200% 활용하는 작업환경 플러그인 공유" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
 - "- [[Workspaces Plus]]: 작업 상황에 맞춰 환경을 빠르게 전환" — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]

@@ -23,4 +23,4 @@ generation_complete: true
 
 ## 출처 언급
 
-- "- [[BRAT]]: 미출시 플러그인을 빠르게 설치하고 실험하기" (- [[BRAT]]: 미출시 플러그인을 빠르게 설치하고 실험하기) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/brat]]: 미출시 플러그인을 빠르게 설치하고 실험하기" (- [[wiki/entities/brat]]: 미출시 플러그인을 빠르게 설치하고 실험하기) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]

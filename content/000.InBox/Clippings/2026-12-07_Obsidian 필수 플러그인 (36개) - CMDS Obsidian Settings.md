@@ -16,7 +16,7 @@ tags:
 
 ### 📌 편집 환경 관련 플러그인
 
-- [[Outliner]]: 글머리 기호를 자유롭게 편집 가능
+- [[wiki/entities/outliner]]: 글머리 기호를 자유롭게 편집 가능
 - [[Various Complements]]: 자주 쓰는 용어 자동 완성
 - [[Editing Toolbar]]: 마크다운 초보자를 위한 편집 툴바
 - [[Highlightr]]: 중요한 내용을 강조하거나 Callouts 쉽게 만들기
@@ -26,7 +26,7 @@ tags:
 
 ### 🗓️ 템플릿 및 일정 관리 플러그인
 
-- [[Templater]]: 문서 서식을 미리 만들어 효율성 극대화
+- [[wiki/entities/templater]]: 문서 서식을 미리 만들어 효율성 극대화
 - [[Calendar]]: 날짜별 노트 기록 및 확인
 - [[Periodic Notes]]: 일기와 회고, 습관화를 위한 필수템
 
@@ -41,14 +41,14 @@ tags:
 ### 🖼️ 비주얼 노트 및 프로젝트 플러그인
 
 - [[Canvas]] (기본 플러그인): 노트와 이미지를 연결해 시각적으로 정리
-- [[Excalidraw]]: 그림과 도형을 이용한 비주얼 노트테이킹
+- [[wiki/entities/excalidraw]]: 그림과 도형을 이용한 비주얼 노트테이킹
 - [[Projects]]: 조건에 맞는 노트 자동 분류 및 관리 → Bases: 공식 플러그인으로 출시 되었습니다. ([공식 문서 보러가기](https://help.obsidian.md/bases))
 - [[Kanban]]: 작업 진행상황을 쉽고 빠르게 관리
 - [[Share Note]]: 작성한 노트를 링크로 간편 공유
 
 ### 🔍 노트 검색 및 연결 플러그인
 
-- [[Omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕
+- [[wiki/entities/omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕
 - [[Graph View]] (기본 플러그인): 옵시디언의 시그니처, 그래프뷰로 아이디어 확장
 - [[Graph Analysis]]: 기존 노트 간 연결을 분석하여 새로운 아이디어 발견
 - [[Strange New Worlds]]: 연결된 노트를 더 빠르게 탐색
@@ -72,12 +72,12 @@ tags:
 
 ### 🛠️ 메타데이터 관리 플러그인
 
-- [[Dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인
+- [[wiki/entities/dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인
 - [[Metadata Menu]]: 노트의 메타데이터를 쉽고 강력하게 관리하기
 
 ### ⚙️ 볼트 및 시스템 관리 플러그인
 
-- [[BRAT]]: 미출시 플러그인을 빠르게 설치하고 실험하기
+- [[wiki/entities/brat]]: 미출시 플러그인을 빠르게 설치하고 실험하기
 - [[Importer]]: 다른 도구에서 옵시디언으로 마이그레이션하기
 - [[Remotely Save & Sync]] (기본 플러그인): 여러 디바이스에서의 완벽한 동기화
 

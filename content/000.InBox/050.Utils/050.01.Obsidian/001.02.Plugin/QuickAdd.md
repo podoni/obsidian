@@ -11,7 +11,7 @@ tags:
   - GTA6
 publish: false
 ---
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/228edcd1cb36057954e35db855e51ae9_MD5.webp]]
+![[228edcd1cb36057954e35db855e51ae9_MD5.webp]]
 [Source](https://blog.kakaocdn.net/dna/3axyX/btsFF5761Xe/AAAAAAAAAAAAAAAAAAAAAKHCQIzcduOnuw7poks6bl07CfZHiV4hMdMZFKdCUYqT/img.webp?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=4N5aOdOuhb1d9ket%2FqfUiDaUc5I%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -46,28 +46,28 @@ Plugin Info
 
 ## 기본 사용 방법
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/a9cf3b40ebfbec00ba9ce9fd152f89ee_MD5.png]]
+![[a9cf3b40ebfbec00ba9ce9fd152f89ee_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/bFpr0o/btsFkKqasRV/AAAAAAAAAAAAAAAAAAAAAFH6IM_yW1HIAp_aLB7A0CbzWphQ5gsW7n1kHfaHriQy/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=uSVOnrQxSVEV52MPdEAwmp8pdz4%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
 
 설정에서 입력 상자에 명령 이름을 입력합니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/1690660a0648c05e9ec19fcbdc129e48_MD5.png]]
+![[1690660a0648c05e9ec19fcbdc129e48_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/bb72KD/btsFmlJ66Fr/AAAAAAAAAAAAAAAAAAAAAIiSl1GgxwAGMJh_MOrK8Ll2uNReMTuTdJLgiPIu_Qhg/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=fHgCjnsTtP9CF3CIAnn2Xwo9rvc%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
 
 Quickad 유형을 설정합니다.(Template, Capture, Macro, Multi)
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/931ddb54a3b259591e92b969c41506af_MD5.png]]
+![[931ddb54a3b259591e92b969c41506af_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/9mPxd/btsFhVFUQ4b/AAAAAAAAAAAAAAAAAAAAAG1EHGoOdMGcSFlUaEa8EHxOgFqfyUSmZQ1a1it56Ssq/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=INXXBXBOP0x574%2BxitWumBb6H10%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
 
 Add Choice를 클릭하여 해당 유형의 명령을 추가하고, 톱니바퀴를 클릭해 해당 설정을 구성해 줍니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/a6594b25fb2eccbde05ea1e1fca88ea4_MD5.png]]
+![[a6594b25fb2eccbde05ea1e1fca88ea4_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/ck93d8/btsFh8SQut0/AAAAAAAAAAAAAAAAAAAAAGuezaPi7vLRcfoeHtXz5hZK1S7Ll-TtOC_OSwBjzfCg/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=kleg3EqURZ7Pquwo%2FVbHtndW1Ro%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -78,7 +78,7 @@ Add Choice를 클릭하여 해당 유형의 명령을 추가하고, 톱니바퀴
 
 ## QuickAdd의 4가지 타입
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/1690660a0648c05e9ec19fcbdc129e48_MD5.png]]
+![[1690660a0648c05e9ec19fcbdc129e48_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/bb72KD/btsFmlJ66Fr/AAAAAAAAAAAAAAAAAAAAAIiSl1GgxwAGMJh_MOrK8Ll2uNReMTuTdJLgiPIu_Qhg/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=fHgCjnsTtP9CF3CIAnn2Xwo9rvc%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -92,7 +92,7 @@ Add Choice를 클릭하여 해당 유형의 명령을 추가하고, 톱니바퀴
 
 템플릿 타입은 Templater 플러그인이나 템플릿 코어 플러그인를 대체하기 위한 것이 아닙니다. 오히려 이들을 보완하고, 더 많은 가능성을 추가하기 위한 것입니다. QuickAdd 형식 구문을 Templater 템플릿 안에서 사용할 수 있으며, 둘 다 작동합니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/745bcaa1a01d6e9437a4d0df74792483_MD5.png]]
+![[745bcaa1a01d6e9437a4d0df74792483_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/dIRb4b/btsFkT2wNuT/AAAAAAAAAAAAAAAAAAAAAIEK300hlPjgaYacd2LK1B4HWKBE37vs6icUxRXL8dCJ/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=pSZTJ6ZCzIXvxWf%2FfHQOBW%2Bi2S0%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -108,13 +108,13 @@ Add Choice를 클릭하여 해당 유형의 명령을 추가하고, 톱니바퀴
 
 Obsidian에서 현재 창 구성을 떠나지 않고 어디서든 빠르게 입력을 캡처하고 저장할 수 있습니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/850a37028cc1dedda80101d9655ae9a0_MD5.png]]
+![[850a37028cc1dedda80101d9655ae9a0_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/orduY/btsFsaalfVC/AAAAAAAAAAAAAAAAAAAAAFdvyu9N40eBFzwZsQiTV9F_ph9WBfWpUu3FcT-Fu0uo/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=8ZFYvzDJzoHap%2B9buBhpYZnF%2Buo%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
 
 - **Capture To**: 캡처하는 파일의 이름입니다.
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/f7c811a5526d2cb75653b47a6b43f536_MD5.png]]
+![[f7c811a5526d2cb75653b47a6b43f536_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/dgl1hj/btsFm8xWDFX/AAAAAAAAAAAAAAAAAAAAADtDrhIEkVp5Xmx0ym5B4fHR4fKwIRLI12U5dLv5G1va/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=MO4b9tMzecafWV1emIfqu3g2dMg%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -123,7 +123,7 @@ Obsidian에서 현재 창 구성을 떠나지 않고 어디서든 빠르게 입�
 - **Task**: 캡처된 텍스트를 Task로 형식화합니다.
 - **Write to bottom of file**: 입력한 내용을 파일의 가장 아래에 배치합니다.
 - **Append link**: 캡처하는 파일에 현재 열려 있는 파일의 링크를 추가합니다.
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/5b8abc74e388817881aab0a4da1357da_MD5.png]]
+![[5b8abc74e388817881aab0a4da1357da_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/6mWd6/btsFm8EHS3y/AAAAAAAAAAAAAAAAAAAAANFhNigeVYqeNagtKl1ox9OFnUgl49oiywjp9B360DEv/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=e1bezPLaAjbZ0fr8OSuRcOvKdGE%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -172,7 +172,7 @@ Content
 
 Content
 ```
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/5d0d5acc5a214718d0a75d942f054aea_MD5.png]]
+![[5d0d5acc5a214718d0a75d942f054aea_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/bygMHo/btsFm34Ev2G/AAAAAAAAAAAAAAAAAAAAAJ4itUJhmOB0KUYylwHWUi9B277KGyMHpU7XyHI8eGEe/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=mOm1SYODDripJYmD17Pwdhx7z14%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인
@@ -185,7 +185,7 @@ Macro는 여러 명령어들을 조합하여 하나의 처리 흐름을 형성�
 
 ### Multi
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_모든 작업을 통합, 자동화를 구현하는 QuickAdd 플러그인/6946f72cc2ff501525e9494e3ca87ca7_MD5.png]]
+![[6946f72cc2ff501525e9494e3ca87ca7_MD5.png]]
 [Source](https://blog.kakaocdn.net/dna/RvtM5/btsFm16OQZc/AAAAAAAAAAAAAAAAAAAAAOGHi7RBwcOPDg8PuCBffptzvEsv542Ow3fJnnCujoXj/img.png?credential=yqXZFxpELC7KVnFOS48ylbz2pIh7yKj8&expires=1798729199&allow_ip=&allow_referer=&signature=iHNd1lSrf88TFe3Zti6tmNMsJME%3D)
 
 옵시디언 플러그인/커뮤니티 플러그인

@@ -24,4 +24,4 @@ Dataview는 옵시디언 노트를 강력한 데이터베이스로 전환해 주
 
 ## 출처 언급
 
-- "- [[Dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인" (- [[Dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인" (- [[wiki/entities/dataview]]: 옵시디언 노트를 데이터베이스로 전환하는 마법 같은 플러그인) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]

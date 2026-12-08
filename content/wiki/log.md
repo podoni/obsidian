@@ -1,9 +1,9 @@
 <!-- llm-wiki-log-header-start -->
-# Wiki Operation Log
+# Wiki 작업 기록
 
-Every ingest, lint run, and maintenance operation is recorded here automatically. For a better experience, use the **Operation History** panel:
-- Cmd+P → "View operation history"
-- Or open from Settings → Auto Maintenance → Operation History
+모든 수집, Lint 실행 및 유지보수 작업이 여기에 자동 기록됩니다. 더 나은 보기를 위해 **작업 기록** 패널을 사용하세요:
+- Cmd+P → "수집 이력 보기"
+- 또는 설정 → 자동 유지보수 → 작업 기록에서
 
 ---
 

@@ -13,12 +13,12 @@ tags:
 
 카르파티의 옵시디언용 LLM 위키 구현 플러그인은 노트와 PDF를 엔티티 페이지, 콘셉트 페이지, 그래프 기반 Q&A, 로컬 우선 프라이버시와 연계된 LLM 기반 지식 베이스로 전환합니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/67ff2fbe207f6722ab35cd9a136a0afd_MD5.jpg]]
-[Source](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F17677&w=1920&q=75) ![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/675d12cca9ad13857dd932ce40677af6_MD5.jpg]]
-[Source](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F7969&w=1920&q=75) ![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/9847b8ef48a171df7c14cb58345a2fac_MD5.jpg]]
+![[67ff2fbe207f6722ab35cd9a136a0afd_MD5.jpg]]
+[Source](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F17677&w=1920&q=75) ![[675d12cca9ad13857dd932ce40677af6_MD5.jpg]]
+[Source](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F7969&w=1920&q=75) ![[9847b8ef48a171df7c14cb58345a2fac_MD5.jpg]]
 [Source](https://community.obsidian.md/_next/image?url=%2Fapi%2Fimages%2F16778&w=1920&q=75)
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/721b6b624b99bbcc19f6ef2f638a21c2_MD5.webp]]
+![[721b6b624b99bbcc19f6ef2f638a21c2_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/llm_wiki_banner.webp)
 
 ## 🧠 옵시디언용 Karpathy LLM 위키 플러그인
@@ -35,7 +35,7 @@ tags:
 
 ---
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/4cbd98ab40c882ac84a78319ec6d9fe1_MD5.webp]]
+![[4cbd98ab40c882ac84a78319ec6d9fe1_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-01-before-after.webp)  
 ***Left:** your untouched original note. **Right:** the interlinked wiki page generated from it — properties, aliases, description, and related concepts.*
 
@@ -96,7 +96,7 @@ your-vault/
 
 1. **Install.** Obsidian → Settings → Community plugins → Browse → search **"Karpathy LLM Wiki"** → Install → Enable. Or visit the [Community Plugin page](https://community.obsidian.md/plugins/karpathywiki) and click **Add to Obsidian**.
 
-	![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/390ad7aef1fae28bbcb35c6c3cc4e526_MD5.webp]]
+	![[390ad7aef1fae28bbcb35c6c3cc4e526_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-02-install.webp)
 2. **Configure a provider.** Open Settings → Karpathy LLM Wiki → pick a provider (OpenAI, Anthropic, Ollama, ChatGPT Plan (Codex OAuth), etc.) → enter API key (not needed for local) → click **Test Connection** → **Save Settings**.
 3. **Ingest one note.** Two ways:
@@ -110,7 +110,7 @@ your-vault/
 
 	오른쪽 잠금 측면 패널이 열려(코파일럿 스타일) 위키와 채팅할 수 있습니다. 답변은 다음과 같습니다 `[[wiki-links]]` 당신의 지식 그래프로 돌아갑니다.
 
-	![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/8960c628b8029bf96f86f108785fa6af_MD5.webp]]
+	![[8960c628b8029bf96f86f108785fa6af_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-07-query-citations.webp)
 
 바로 그겁니다. **수집** **및** 쿼리 **위키** 는 언제든지 원클릭 액세스할 수 있도록 왼쪽 리본에 고정되어 있습니다`Cmd` macOS에서, `Ctrl` Windows/Linux에서.)
@@ -130,7 +130,7 @@ your-vault/
 | ⏹ **Cancel** | `Cmd+P` / `Ctrl+P` → "현재 수집 취소" 또는 상태 표시줄을 클릭하면 다음 배치 경계에서 깔끔하게 멈춥니다. |
 | 📊 **Ingestion history** | `Cmd+P` / `Ctrl+P` → "작업 기록 보기" — 과거 수집, 보풀 보고서 및 유지 관리 실행에 대한 검색 가능한 UI입니다. |
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/15ad4e057c36dbb779374a5eb2bb8afb_MD5.webp]]
+![[15ad4e057c36dbb779374a5eb2bb8afb_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-03-commands.webp)
 
 | Before | After |
@@ -151,7 +151,7 @@ your-vault/
 - 🧩 **스마트 병합 및 모순 상태** — 별칭을 유지하면서 병합을 복제합니다; 모순은 소스 속성으로 플래그가 지정됩니다; `reviewed: true` 페이지는 덮어쓰기로부터 보호됩니다.
 - 🎨 **One tag vocabulary, yours** — the tags a page may carry come from your notes' nested tags, the tags already on wiki pages, and the Custom (user-defined) list in Settings → Wiki Configuration → Tag Vocabulary Configuration. Prompt, write gate, lint, and retag all read that one list, so what the model is offered is what lands on disk; a value outside it is dropped, never written. Small models still drift (about one run in ten returns the model's own taxonomy) — the gate catches it and Lint reports the page. Design anchor: [Issue #328](https://github.com/GD4AI/obsidian-llm-wiki/issues/328).
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/1b943eeb11ae797d455adf5be30a6e53_MD5.webp]]
+![[1b943eeb11ae797d455adf5be30a6e53_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-04-entity-page.webp)
 
 ### 📄 Document / PDF / Image ingest
@@ -196,7 +196,7 @@ Six on-ramps, switchable per ingest:
 - ⚡ **Smart fix all** — one-click causal-order repair: fill aliases → merge duplicates → fix dead links → link orphans → expand empty pages, with a per-phase report.
 - 📊 **Operation history panel** — searchable, filterable UI for past ingestions, lint reports, and maintenance runs.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/b46a0fee458de46b0165986de077b7b0_MD5.webp]]
+![[b46a0fee458de46b0165986de077b7b0_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-08-lint-report.webp)
 
 ⚙️ **Gates that run before a call is paid for & settings that shape a run**
@@ -235,7 +235,7 @@ Most of what the plugin does is decided for you. These eight settings change tha
 - 📚 **14 wiki-output languages** — same set; pick in Settings → Wiki Configuration, plus a Custom input option for ad-hoc prompts.
 - **All UI strings translated per locale** — every label, modal, and notice. Adding another language is contributor-driven (PR #159 pattern).
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/7bfa53739bda8121b7544dbddd523ea6_MD5.webp]]
+![[7bfa53739bda8121b7544dbddd523ea6_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-06-language-settings.webp)
 
 ### 📝 Frontmatter keys the plugin reads
@@ -260,7 +260,7 @@ These keys on your own notes change what ingest does. All are optional, and a no
 - 📄 **[MinerU multi-format backend](https://mineru.net/apiManage/docs)** — what used to be a separate CLI/UI step is a built-in plugin switch; see [Document / PDF / Image ingest](#-document--pdf--image-ingest). The [MinerU online service](https://mineru.net/OpenSourceTools/Extractor) and [self-hosted MinerU](https://github.com/opendatalab/mineru) are also supported.
 - 🕸️ **옵시디언** 그래프 보기 — 모든 위키 페이지에서 기본 그래프 열기 `[[wiki-link]]` 노드가 되며, 모든 백링크는 엣지가 됩니다. 내장, 추가 번들 크기 제로. **Render the configured** L **LM Wiki graph** 명령어는 이미 위키 폴더에 필터링되어 태그별로 색칠된 동일한 보기를 엽니다.
 
-	![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/15cf8c7f38cdfc047de2a7e005f8e046_MD5.webp]]
+	![[15cf8c7f38cdfc047de2a7e005f8e046_MD5.webp]]
 [Source](https://github.com/GD4AI/obsidian-llm-wiki/blob/main/docs/assets/readme/readme-05-graph-view.webp)
 - ✂️ **[Obsidian Web Clipper](https://obsidian.md/clipper)** — official browser extension. Save web pages (articles, blog posts, Reddit threads, Hacker News, research papers, YouTube transcripts) into any folder of your vault, then run **Ingest from folder** to batch-extract entities and concepts.
 - **[📊 Dataview](https://github.com/blacksmithgu/obsidian-dataview)** — DQL이 있는 데이터베이스처럼 위키를 쿼리합니다 (`LIST FROM "wiki/entities" WHERE contains(tags, "person")`) 또는 JS API. 플러그인은 표준 프론트매터를 작성합니다 (`tags:`, `type:`, `aliases:`) 모든 페이지에서.
@@ -433,7 +433,7 @@ Apache License, Version 2.0 — see [LICENSE](https://github.com/gd4ai/obsidian-
 
 **Maintainers:** [@green-dalii](https://github.com/green-dalii) (author) · [@DocTpoint](https://github.com/DocTpoint) (co-maintainer since September 2026)
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Karpathy LLM Wiki/714a9f7c7419d7003030fdf567231181_MD5.svg]]
+![[714a9f7c7419d7003030fdf567231181_MD5.svg]]
 [Source](https://www.star-history.com/?repos=green-dalii%2Fobsidian-llm-wiki&type=timeline&legend=bottom-right)
 
 [

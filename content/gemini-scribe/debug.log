@@ -2,3 +2,24 @@
 Error: net::ERR_CONNECTION_REFUSED
     at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
     at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[2026-12-08T09:22:58.715+09:00] [WARN] [Gemini Scribe] [OllamaModelsService] Failed to fetch model list: net::ERR_CONNECTION_REFUSED
+Error: net::ERR_CONNECTION_REFUSED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[2026-12-08T10:18:34.601+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:18:34.603+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:18:51.294+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:18:51.294+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:20:49.256+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:20:49.257+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:21:10.948+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:21:10.949+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:22:17.851+09:00] [WARN] [Gemini Scribe] [OllamaModelsService] Failed to fetch model list: net::ERR_CONNECTION_REFUSED
+Error: net::ERR_CONNECTION_REFUSED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[2026-12-08T10:24:27.840+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:24:27.842+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:24:51.347+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool activate_skill failed: Skill "clear_dummy_line" not found args: {"name":"clear_dummy_line"}
+[2026-12-08T10:24:51.348+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-08T10:35:15.168+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after tool execution

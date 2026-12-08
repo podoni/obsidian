@@ -17,7 +17,7 @@ tags:
 
 [옵시디언에 추가](obsidian://show-plugin?id=local-llm-helper)
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Local LLM Helper/2d518b360d58fa3848436b76499cefd5_MD5.png]]
+![[2d518b360d58fa3848436b76499cefd5_MD5.png]]
 [Source](https://raw.githubusercontent.com/manimohans/obsidian-local-llm-helper/HEAD/assets/logo.png)
 
 ## 로컬 LLM 도우미
@@ -29,7 +29,7 @@ tags:
 
 [설치](#install) · [빠른 시작](#quick-start-with-ollama) · [개인정보 보호](#what-leaves-your-vault) · [릴리스](https://github.com/manimohans/obsidian-local-llm-helper/releases)
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Local LLM Helper/2ecb015fe2f7d32448339f21fb7d6867_MD5.png]]
+![[2ecb015fe2f7d32448339f21fb7d6867_MD5.png]]
 [Source](https://raw.githubusercontent.com/manimohans/obsidian-local-llm-helper/HEAD/assets/vault-radar.png)  
 <sub>볼트 레이더는 변경된 노트를 작고 인용된 요약본으로 변환합니다. 파일 탐색이 숨겨진 합성 데모 볼트에서 캡처되었습니다.</sub>
 
@@ -110,7 +110,7 @@ flowchart LR
 
 레이더 카드에 **매핑** 을 선택하여 목적지와 사용 가능한 증거를 검토한 다음 로컬 옵시디언 생성을 확인합니다 `.canvas` 아래에 파일을 작성합니다 `Vault Radar Maps/`. 카드의 통찰력과 다음 행동이 중심에 있습니다. 사용 가능한 인용된 노트는 클릭 가능한 파일 노드로 표시되며, 누락된 소스는 건너뛸 수 있습니다. 증거 가장자리는 이러한 노트를 인사이트와 연결합니다. 소스 노트는 변경되지 않으며, 기존 파일은 덮어쓰기되지 않으며, 플러그인은 추가 모델이나 API 요청을 하지 않습니다. 옵시디언은 인용된 노트를 렌더링할 때 외부 임베드를 로드할 수 있습니다.
 
-![[000.InBox/001.Obsidian/_resources/2026-12-07_Local LLM Helper/edc3923aa5b75c771982c50d8ce5b92f_MD5.png]]
+![[edc3923aa5b75c771982c50d8ce5b92f_MD5.png]]
 [Source](https://raw.githubusercontent.com/manimohans/obsidian-local-llm-helper/HEAD/assets/source-scoped-chat.png)  
 <sub>소스 범위 채팅은 두 개의 레이더 소스에 고정된 상태로 유지되며 클릭 가능한 인용문을 반환합니다. 합성 데모 볼트에서 캡처됨.</sub>
 

@@ -23,4 +23,4 @@ generation_complete: true
 
 ## 출처 언급
 
-- "- [[Outliner]]: 글머리 기호를 자유롭게 편집 가능" (- [[Outliner]]: 글머리 기호를 자유롭게 편집 가능) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/outliner]]: 글머리 기호를 자유롭게 편집 가능" (- [[wiki/entities/outliner]]: 글머리 기호를 자유롭게 편집 가능) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]

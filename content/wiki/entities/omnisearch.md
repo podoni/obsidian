@@ -27,4 +27,4 @@ Omnisearch는 노트를 매우 빠르게 찾아주는 검색 기능 중심의 �
 
 ## 출처 언급
 
-- "- [[Omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕" (- [[Omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕" (- [[wiki/entities/omnisearch]]: 노트를 빠르게 찾아주는 검색의 왕) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]

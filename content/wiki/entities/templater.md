@@ -26,4 +26,4 @@ Templater는 문서 서식을 미리 만들어 작업 효율성을 극대화시�
 
 ## 출처 언급
 
-- "- [[Templater]]: 문서 서식을 미리 만들어 효율성 극대화" (- [[Templater]]: 문서 서식을 미리 만들어 효율성 극대화) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
+- "- [[wiki/entities/templater]]: 문서 서식을 미리 만들어 효율성 극대화" (- [[wiki/entities/templater]]: 문서 서식을 미리 만들어 효율성 극대화) — [[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings|2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings]]
