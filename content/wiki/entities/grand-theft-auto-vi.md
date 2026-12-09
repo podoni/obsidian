@@ -50,4 +50,4 @@ Grand Theft Auto VI는 [[entities/rockstar-games|Rockstar Games]]에서 개발 �
 
 ## 출처 언급
 
-- "GTA VI 타이틀 업데이트 930.087.001 패치 노트 (PS5 / Xbox Series X|S)" (GTA VI 타이틀 업데이트 930.087.001 패치 노트 (PS5 / Xbox Series X|S)) — [[GTA6 신규 업데이트 930.087.001 패치 노트 - 11월 30일|2026-12-07_GTA6 신규 업데이트 930.087.001 패치 노트 - 11월 30일]]
+- "GTA VI 타이틀 업데이트 930.087.001 패치 노트 (PS5 / Xbox Series X|S)" (GTA VI 타이틀 업데이트 930.087.001 패치 노트 (PS5 / Xbox Series X|S)) — [[신규 업데이트 930.087.001 패치 노트 - 11월 30일|2026-12-07_GTA6 신규 업데이트 930.087.001 패치 노트 - 11월 30일]]

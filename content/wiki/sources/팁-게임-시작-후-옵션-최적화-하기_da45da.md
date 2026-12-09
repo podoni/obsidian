@@ -3,13 +3,13 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "팁!) 게임 시작 후 옵션 최적화 하기!"
-  - "GTA6 옵션 최적화 가이드"
+  - 팁!) 게임 시작 후 옵션 최적화 하기!
+  - GTA6 옵션 최적화 가이드
 contentHash: df4-54058887
 linkHash: 879-2a221243
-source_file: "[[000.InBox/Clippings/GTA6/팁!) 게임 시작 후 옵션 최적화 하기!.md]]"
+source_file: "[[게임 시작 후 옵션 최적화 하기]]"
 generation_complete: true
 ---
 
@@ -17,7 +17,7 @@ generation_complete: true
 
 ## 출처
 
-- 원본 파일: [[000.InBox/Clippings/GTA6/팁!) 게임 시작 후 옵션 최적화 하기!.md]]
+- 원본 파일: [[게임 시작 후 옵션 최적화 하기]]
 - 수집됨: 2026-12-09
 
 ## 핵심 내용
@@ -43,8 +43,8 @@ generation_complete: true
 
 ## 출처 언급
 
-- "source: https://bbs.ruliweb.com/game/86923/read/9436160?cate=14&page=2" — [[000.InBox/Clippings/GTA6/팁!) 게임 시작 후 옵션 최적화 하기!|팁!) 게임 시작 후 옵션 최적화 하기!]]
+- "source: https://bbs.ruliweb.com/game/86923/read/9436160?cate=14&page=2" — [[게임 시작 후 옵션 최적화 하기|게임 시작 후 옵션 최적화 하기]]
 - "tags:
   - clippings
-  - GTA6" — [[000.InBox/Clippings/GTA6/팁!) 게임 시작 후 옵션 최적화 하기!|팁!) 게임 시작 후 옵션 최적화 하기!]]
-- "팁!) 게임 시작 후 옵션 최적화 하기!" — [[000.InBox/Clippings/GTA6/팁!) 게임 시작 후 옵션 최적화 하기!|팁!) 게임 시작 후 옵션 최적화 하기!]]
+  - GTA6" — [[게임 시작 후 옵션 최적화 하기|게임 시작 후 옵션 최적화 하기]]
+- "팁!) 게임 시작 후 옵션 최적화 하기!" — [[게임 시작 후 옵션 최적화 하기|게임 시작 후 옵션 최적화 하기]]

@@ -1243,3 +1243,75 @@ P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests
     at async Object.start (plugin:gemini-scribe:1417:10267)
     at async plugin:gemini-scribe:1417:2076
     at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:32.901+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 25s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 25s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:32.903+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1061ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 25s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 25s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:41.858+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 16s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 16s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:41.858+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2106ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 16s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 16s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:52.839+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 5s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 5s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T17:12:52.840+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4093ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 5s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input tokens per minute on Free Tier). Please retry in 5s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
