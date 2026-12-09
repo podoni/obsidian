@@ -3,6 +3,7 @@ title: Omnisearch
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Omnisearch

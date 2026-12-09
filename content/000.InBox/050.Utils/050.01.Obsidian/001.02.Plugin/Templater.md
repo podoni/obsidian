@@ -3,6 +3,7 @@ title: Templater
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Templater

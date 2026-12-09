@@ -3,6 +3,7 @@ title: Excalidraw
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Excalidraw

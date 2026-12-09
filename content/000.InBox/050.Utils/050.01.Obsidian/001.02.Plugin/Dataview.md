@@ -3,6 +3,7 @@ title: Dataview
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Dataview

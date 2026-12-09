@@ -3,6 +3,7 @@ title: Smart Composer
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Smart Composer

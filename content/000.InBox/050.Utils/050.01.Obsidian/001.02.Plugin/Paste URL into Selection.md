@@ -3,6 +3,7 @@ title: Paste URL into Selection
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Paste URL into Selection

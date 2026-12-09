@@ -7,8 +7,9 @@ published: 2024-02-06
 created: 2026-12-07
 description: obsidian 활용법, 옵시디언, 지식관리방법론, 제2의뇌, 노트관리방법론, 세컨드브레인
 tags:
-  - clippings
-  - GTA6
+  - plugin
+  - obsidian
+  - obsidian/plugin
 publish: false
 ---
 ![[228edcd1cb36057954e35db855e51ae9_MD5.webp]]

@@ -3,6 +3,7 @@ title: Tag Wrangler
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Tag Wrangler

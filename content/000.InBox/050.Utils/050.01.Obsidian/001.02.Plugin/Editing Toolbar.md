@@ -3,6 +3,7 @@ title: Editing Toolbar
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Editing Toolbar

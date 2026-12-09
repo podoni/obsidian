@@ -3,6 +3,7 @@ title: Smart Connections
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Smart Connections

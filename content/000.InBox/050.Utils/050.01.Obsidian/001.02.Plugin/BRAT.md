@@ -3,6 +3,7 @@ title: BRAT
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # BRAT

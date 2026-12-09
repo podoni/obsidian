@@ -3,6 +3,7 @@ title: Kanban
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Kanban

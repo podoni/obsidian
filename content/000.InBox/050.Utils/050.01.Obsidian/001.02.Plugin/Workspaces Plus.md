@@ -3,6 +3,7 @@ title: Workspaces Plus
 tags:
   - plugin
   - obsidian
+  - obsidian/plugin
 publish: false
 ---
 # Workspaces Plus
