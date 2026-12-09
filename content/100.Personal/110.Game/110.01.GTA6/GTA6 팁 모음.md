@@ -7,11 +7,9 @@ publish: true
 created: 2026-12-07
 description: GTA6 관련 팁 및 공략 모음 노트
 ---
-
 [GTA6지도](https://gta6.inven.co.kr/db/map)
 [GTA6 DC 게시판](https://gall.dcinside.com/mgallery/board/view/?id=gta6&no=95613&page=1)
 [GTA6 공략](https://script.google.com/macros/s/AKfycbwbcP0ocUXGsQAiiip_4XmB5Yjocqe0C6NDm49cusr5s67QGX5EmvrUwmo1aU2ztM07/exec)
-
 # GTA6 팁 및 공략 모음
 
 본 문서는 GTA6 관련 주요 팁, 공략, 업데이트 및 유용한 정보들을 정리하고 연결한 모음 노트입니다.
