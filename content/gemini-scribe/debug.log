@@ -444,3 +444,802 @@ P1: 429 Rate limit exceeded for model gemini-3.8-flash (limit: 20 requests per d
     at async Object.start (plugin:gemini-scribe:1417:10267)
     at async plugin:gemini-scribe:1417:2076
     at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:23.694+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m34s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m34s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:23.694+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1072ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m34s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m34s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:32.569+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m25s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m25s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:32.569+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2016ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m25s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m25s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:42.389+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m15s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m15s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:58:42.389+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4324ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m15s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h1m15s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:20.833+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h37s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h37s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:20.833+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1021ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h37s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h37s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:30.885+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h27s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h27s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:30.885+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2069ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h27s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h27s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:41.367+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h16s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h16s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:41.367+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4062ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h16s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h16s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:53.974+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:53.974+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T14:59:53.974+09:00] [ERROR] [Gemini Scribe] [AgentViewTools] Failed to process tool results: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 2h4s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:32.004+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m26s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m26s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:32.004+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1078ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m26s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m26s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:40.461+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m17s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m17s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:40.461+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2193ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m17s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m17s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:50.003+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m8s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m8s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:01:50.003+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4108ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m8s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h58m8s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:02:01.481+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:02:01.481+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:02:01.481+09:00] [ERROR] [Gemini Scribe] [AgentViewTools] Failed to process tool results: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h57m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:31.226+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m27s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m27s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:31.226+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1021ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m27s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m27s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:39.959+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m18s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m18s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:39.959+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2092ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m18s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m18s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:49.817+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m8s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m8s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:05:49.818+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4354ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m8s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h54m8s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:06:02.095+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:06:02.095+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:06:02.095+09:00] [ERROR] [Gemini Scribe] Failed to send message: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m56s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:06:55.392+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m2s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m2s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:06:55.392+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1085ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m2s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h53m2s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:04.099+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m54s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m54s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:04.099+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2174ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m54s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m54s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:13.920+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m44s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m44s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:13.921+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4021ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m44s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m44s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:25.900+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:25.900+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:07:25.900+09:00] [ERROR] [Gemini Scribe] Failed to send message: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h52m32s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:40.030+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m18s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m18s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:40.030+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1041ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m18s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m18s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:48.878+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m9s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m9s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:48.878+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2029ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m9s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h51m9s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:59.175+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m59s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m59s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:08:59.175+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4151ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m59s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m59s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:02.124+09:00] [ERROR] [Gemini Scribe] Failed to send message: Stream was cancelled
+Error: Stream was cancelled
+    at abortError (plugin:gemini-scribe:1482:26055)
+    at l (plugin:gemini-scribe:1423:856)
+    at Un (plugin:gemini-scribe:1423:1427)
+    at async pD.dispatchResponse (plugin:gemini-scribe:1744:839)
+    at async pD.sendMessage (plugin:gemini-scribe:1719:2798)
+[2026-12-09T15:09:13.785+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m44s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m44s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:13.785+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1090ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m44s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m44s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:22.085+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m36s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m36s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:22.085+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2126ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m36s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m36s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:32.063+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m26s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m26s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:32.063+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4193ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m26s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m26s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:43.673+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:43.673+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:09:43.673+09:00] [ERROR] [Gemini Scribe] Failed to send message: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h50m14s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:35.459+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m22s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m22s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:35.459+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 1/4). Retrying in 1091ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m22s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m22s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:44.277+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m14s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m14s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:44.277+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 2/4). Retrying in 2084ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m14s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m14s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:54.459+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m3s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m3s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:10:54.460+09:00] [WARN] [Gemini Scribe] Streaming failed (attempt 3/4). Retrying in 4107ms... 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m3s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h49m3s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:11:10.730+09:00] [ERROR] [Gemini Scribe] [GeminiClient] Error streaming interaction: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:11:10.733+09:00] [ERROR] [Gemini Scribe] Streaming failed after 4 attempts: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
+[2026-12-09T15:11:10.735+09:00] [ERROR] [Gemini Scribe] Failed to send message: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 500 requests per day on Free Tier). Please retry in 1h48m47s or upgrade your tier at https://ai.dev/rate-limit.
+    at Qne (plugin:gemini-scribe:775:83237)
+    at BFe (plugin:gemini-scribe:775:83501)
+    at ru (plugin:gemini-scribe:775:83330)
+    at NU (plugin:gemini-scribe:776:81489)
+    at async f (plugin:gemini-scribe:777:10165)
+    at async K1.create (plugin:gemini-scribe:777:10300)
+    at async G_.createInteraction (plugin:gemini-scribe:1417:10607)
+    at async Object.start (plugin:gemini-scribe:1417:10267)
+    at async plugin:gemini-scribe:1417:2076
+    at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)

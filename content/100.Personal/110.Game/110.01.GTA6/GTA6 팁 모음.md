@@ -8,7 +8,10 @@ created: 2026-12-07
 updated: 2026-12-09
 description: GTA6 관련 팁 및 공략 모음 노트
 ---
-[GTA6 지도](https://gta6.inven.co.kr/db/map) | [GTA6 DC 게시판](https://gall.dcinside.com/mgallery/board/view/?id=gta6&no=95613&page=1) | [GTA6 공략](https://script.google.com/macros/s/AKfycbwbcP0ocUXGsQAiiip_4XmB5Yjocqe0C6NDm49cusr5s67QGX5EmvrUwmo1aU2ztM07/exec)
+[GTA6 지도](https://gta6.inven.co.kr/db/map)
+[GTA6 DC 게시판](https://gall.dcinside.com/mgallery/board/view/?id=gta6&no=95613&page=1)
+[GTA6 공략](https://script.google.com/macros/s/AKfycbwbcP0ocUXGsQAiiip_4XmB5Yjocqe0C6NDm49cusr5s67QGX5EmvrUwmo1aU2ztM07/exec)
+[GTA6 의상 모음](https://gtafits.com/items)
 
 # GTA6 팁 및 공략 통합 모음
 
