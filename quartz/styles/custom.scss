@@ -5,3 +5,12 @@
 .page {
   max-width: 100% !important;
 }
+
+html,
+body,
+.markdown-preview-view {
+  --line-width: 100% !important;
+  --max-width: 100% !important;
+  --content-margin-start: 0px !important;
+  --content-line-width: 100% !important;
+}
