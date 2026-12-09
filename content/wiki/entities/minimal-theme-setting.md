@@ -16,8 +16,8 @@ generation_complete: true
 
 ## 관련 엔티티
 
-- [[entities/outliner|Outliner]]
-- [[entities/templater|Templater]]
+- [[wiki/concepts/outliner|Outliner]]
+- [[wiki/concepts/templater|Templater]]
 - [[entities/dataview|Dataview]]
 
 ## 관련 개념

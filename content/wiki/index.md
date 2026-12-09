@@ -1,38 +1,210 @@
 # Wiki Index
 
-> Auto-generated knowledge base directory
+> 자동 생성 지식 베이스 디렉토리
 
 > Note: Text in backticks after page names shows aliases — alternative names, abbreviations, or translations.
 
 
-## Entities
+## 엔티티
 
-- [[entities/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings|2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings]] `aliases: Obsidian 필수 플러그인 36개, CMDS Obsidian Settings, Obsidian 필수 플러그인` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 본 문서는 옵시디언 고수가 추천하는 36개의 필수 플러그인을 편집 환경, 템플릿 및 일정 관리, 자료 관리, 비주얼 노트 및 프로젝트, 노트 검색 및 연결, 꾸미기 및 시각화, 폴
-- [[entities/brat|brat]] `aliases: Beta Reviewers Auto-update Tester` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - - [[entities/outliner|Outliner]]
-- [[entities/minimal-theme-setting|minimal-theme-setting]] `aliases: Minimal Theme Settings, 미니멀 테마 세팅` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - - [[entities/outliner|Outliner]]
-- [[entities/smart-connections|smart-connections]] `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 스마트 커넥션스는 AI 기반의 추천 기능을 활용하여 옵시디언 노트 간의 연결성을 높여주는 학습 및 AI 관련 플러그인입니다. 사용자가 작성한 노트들을 인공지능이 분석하여 연관된 문
-- [[entities/excalidraw|excalidraw]] `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Excalidraw는 그림과 도형을 이용해 비주얼 노트테이킹을 가능하게 해주는 비주얼 노트 및 프로젝트 플러그인입니다. 텍스트 위주의 노트 작성에서 벗어나 시각적인 다이어그램과 스
-- [[entities/omnisearch|omnisearch]] `aliases: 옴니서치` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Omnisearch는 노트를 매우 빠르게 찾아주는 검색 기능 중심의 노트 검색 및 연결 플러그인이다. 일반적인 검색 기능을 넘어 옵시디언 내의 다양한 콘텐츠를 효율적으로 탐색할 수
-- [[entities/obsidian-web-clipper|obsidian-web-clipper]] `aliases: Obsidian Web Clipper, 옵시디언 웹 클리퍼, Web Clipper` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 옵시디언 웹 클리퍼는 웹 페이지 클리핑의 정석으로 불리는 공식 크롬 확장 프로그램입니다. 사용자가 웹에서 자료를 수집하는 시간을 대폭 절약할 수 있도록 도와줍니다. 이 도구는 옵시
-- [[entities/dataview|dataview]] `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Dataview는 옵시디언 노트를 강력한 데이터베이스로 전환해 주는 마법 같은 메타데이터 관리 플러그인입니다. 사용자가 작성한 노트 속 메타데이터를 기반으로 표, 리스트, 작업 목
-- [[entities/templater|templater]] `aliases: Templater 플러그인, Obsidian Templater` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Templater는 문서 서식을 미리 만들어 작업 효율성을 극대화시켜 주는 템플릿 및 일정 관리 플러그인입니다. 반복적인 노트 작성 작업을 자동화하고 일관된 형식을 유지할 수 있도
-- [[entities/outliner|outliner]] `aliases: Outliner 플러그인, Obsidian Outliner` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - - [[entities/templater|Templater]]
-- [[entities/joysystem|joysystem]] `aliases: 조이시스템, 조이 시스템` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - JoySystem은 게임 내 콘솔 기기 또는 가상 게임 시스템의 명칭입니다. 플레이어가 게임 내에서 다양한 미니게임이나 소프트웨어를 즐길 수 있는 환경을 제공합니다. 최근 패치 [
-- [[entities/zombix|zombix]] `aliases: 좀비크릭스` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Zombix는 게임 내에서 등장하는 아이템, 미션 요소 또는 콘텐츠의 일종이다. 과거 패치 이전에는 미션 진행 중 Zombix를 무제한으로 소지할 수 있는 문제가 존재했으나, 최신
-- [[entities/waink|waink]] `aliases: 웨이잉크, WAiNK 앱` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - WAiNK는 게임 내 스마트폰이나 디지털 기기에서 구동되는 애플리케이션의 일종입니다. 플레이어가 [[entities/grand-theft-auto-vi|Grand Theft Aut
+- [[entities/paste-url-into-selection|paste-url-into-selection]] `source: paste-url-into-selection_ea56c6` - Paste URL into Selection은 웹에서 자료를 수집하는 시간을 절약해주는 [[entities/obsidian|Obsidian]] 플러그인입니다. 사용자가 선택한 텍스
+- [[entities/smart-composer|smart-composer]] `aliases: Smart Composer, 스마트 컴포저` `source: smart-composer_2ca249` - Smart Composer는 Obsidian 환경에서 인공지능(AI)의 도움을 받아 글쓰기를 지원해주는 플러그인 제품이다. 본 소스에서는 사용자가 더 스마트한 글쓰기를 할 수 있도
+- [[entities/translate|translate]] `aliases: Obsidian Translate, 번역기` `source: translate_279e54` - Translate 문서는 세상에서 가장 빠른 번역기를 표방하는 Obsidian 플러그인 또는 관련 도구를 다루는 소프트웨어 제품 [[entities/translate|Transla
+- [[entities/local-llm-helper|local-llm-helper]] `aliases: 로컬 LLM 도우미, 로컬 LLM 헬퍼, Local LLM Helper` `source: 2026-12-07_local-llm-helper_8a5d10` - Local LLM Helper는 옵시디언 내부에서 로컬 LLM 서버를 연동하여 노트 보강, RAG 기반 채팅, 볼트 레이더 요약 및 의미 검색 등을 수행할 수 있게 해주는 플러그인
+- [[entities/옵시디언-강좌-사이트|옵시디언-강좌-사이트]] `aliases: Obsidian 강좌 사이트, 옵시디언 클래스, Obsidian Course Site` `source: 옵시디언-강좌-사이트_5e31da` - 옵시디언 강좌 사이트는 옵시디언(Obsidian) 활용과 관련된 외부 웹사이트 링크 및 커뮤니티 플러그인 정보를 담고 있는 유틸리티 노트입니다. 슬래시페이지(Slashpage)를 
+- [[entities/dbeaver|dbeaver]] `aliases: 최신 DBeaver, 디비버` `source: dbeaver-설정_8669b4` - DBeaver는 다양한 데이터베이스를 관리할 수 있는 인기 있는 데스크톱 기반 데이터베이스 관리 툴입니다. 최신 버전에는 Java 17 이상이 번들되어 제공되며, 사용 환경에 맞추
+- [[entities/클로디언|클로디언]] `aliases: 클로디언 플러그인, Claudian` `source: 2026-12-08_옵시디언-llm-wiki-+-클로드로-나만의-ai-브레인-만들기-26년-9월-최신_1e72e5` - 클로디언은 [[entities/obsidian|옵시디언]] 내에서 [[entities/클로드-코드|클로드]]를 직접 사용할 수 있도록 지원하는 커뮤니티 플러그인입니다. 터미널 사용
+- [[entities/클로드-코드|클로드-코드]] `aliases: Claude Code, 클로드, Claude` `source: 2026-12-08_옵시디언-llm-wiki-+-클로드로-나만의-ai-브레인-만들기-26년-9월-최신_1e72e5` - 클로드 코드는 터미널 환경 또는 옵시디언 플러그인(클로디언)을 통해 실행할 수 있는 대화형 AI 도구로, 지식 위키의 '사서' 역할을 담당합니다. 사용자가 수집한 1층 원본 데이터
+- [[entities/케이터링-트럭catering-truck|케이터링-트럭catering-truck]] `source: gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018` - 케이터링 트럭(Catering Truck)은 GTA VI 스토리 진행 중 플레이어가 수행하게 되는 주요 미션 중 하나이다. 본 패치 전에는 미션이 게임 내에 두 번 표시되어 정상적
+- [[entities/실종된-관광객missing-tourists|실종된-관광객missing-tourists]] `aliases: Missing Tourists, 실종된 관광객` `source: gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018` - 실종된 관광객(Missing Tourists)은 게임 [[entities/grand-theft-auto-vi|GTA VI]]의 챕터 3에서 진행되는 주요 미션입니다. 이전 버전에서
+- [[entities/스쿠터-브로스|스쿠터-브로스]] `aliases: 스쿠터브로스, Scooter Bros` `source: 2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb` - 스쿠터 브로스는 게임 내에서 차량을 관리하고 호출할 수 있는 스마트폰 앱 기능입니다. 지도에서 등록한 내 차량이 잘 보이지 않을 때 이 앱을 통해 바로 앞으로 불러올 수 있으며 압
+- [[entities/방독면-마스크랑-수술용-마스크-얻는-장소|방독면-마스크랑-수술용-마스크-얻는-장소]] `aliases: 방독면 및 수술용 마스크 획득 장소, 마스크 얻는 위치` `source: 방독면-마스크랑-수술용-마스크-얻는-장소_aeb664` - 본 문서는 게임 내에서 방독면과 수술용 마스크를 획득할 수 있는 구체적인 장소와 방법을 안내하는 클리핑 자료입니다. 음악 소리가 크게 나는 특정 집의 뒤쪽을 통해 쉽게 접근할 수 
+- [[entities/데이트야its-a-date|데이트야its-a-date]] `aliases: It's a Date, 데이트야` `source: gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018` - 데이트야(It's a Date)는 [[entities/grand-theft-auto-vi|GTA VI]]에서 플레이어가 상호작용하고 추적할 수 있는 인게임 콘텐츠 및 미션입니다. 
 - [[entities/xbox-series-xs|xbox-series-xs]] `aliases: Xbox Series X, Xbox Series S, XSX/S` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Xbox Series X/S는 Microsoft에서 출시한 차세대 콘솔 기기 시리즈입니다. 최근 [[entities/grand-theft-auto-vi|Grand Theft Aut
+- [[entities/workspaces-plus|workspaces-plus]] `aliases: Workspaces Plus, 옵시디언 워크스페이스 플러스` `source: workspaces-plus_0a7f0a` - Workspaces Plus는 [[Obsidian]] 환경에서 작업 상황에 맞춰 작업 환경을 빠르고 효율적으로 전환할 수 있도록 지원하는 플러그인 제품이다. 사용자가 자주 사용하는
+- [[entities/waink|waink]] `aliases: 웨이잉크, WAiNK 앱` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - WAiNK는 게임 내 스마트폰이나 디지털 기기에서 구동되는 애플리케이션의 일종입니다. 플레이어가 [[entities/grand-theft-auto-vi|Grand Theft Aut
+- [[entities/various-complements|various-complements]] `aliases: 자주 쓰는 용어 자동 완성, 자동 완성` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - Various Complements는 노트 작성 시 단어 자동 완성 및 추천 기능을 제공하여 글쓰기 생산성을 높여주는 Obsidian 플러그인입니다. 자주 쓰는 용어 자동 완성은 
+- [[entities/tag-wrangler|tag-wrangler]] `aliases: Tag Wrangler` `source: tag-wrangler_f540ea` - Tag Wrangler는 옵시디언(Obsidian) 환경에서 태그 관리를 효율적으로 수행할 수 있도록 지원하는 필수 플러그인 제품입니다. 사용자가 복잡하게 얽힌 태그들을 쉽게 정리
+- [[entities/style-setting|style-setting]] `aliases: Style Settings, 스타일 세팅, Style Setting 플러그인` `source: style-setting_70c80c` - Style Setting은 옵시디언에서 사용자의 개인 취향에 맞추어 인터페이스와 외관을 세부적으로 스타일링할 수 있도록 돕는 플러그인입니다. 이 도구를 통해 사용자는 기본 테마를 
+- [[entities/strange-new-worlds|strange-new-worlds]] `aliases: Strange New Worlds, plugin` `source: strange-new-worlds_fc9c02` - Strange New Worlds는 Obsidian 환경에서 작동하며 연결된 노트를 더 빠르게 탐색할 수 있도록 지원하는 플러그인 제품입니다. 이 도구는 사용자가 지식베이스 내에서
+- [[entities/smart-connections|smart-connections]] `aliases: Smart Connections plugin, 옵시디언 스마트 커넥션, Smart Connections Obsidian` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 스마트 커넥션스는 AI 기반의 추천 기능을 활용하여 옵시디언 노트 간의 연결성을 높여주는 학습 및 AI 관련 플러그인입니다. 사용자가 작성한 노트들을 인공지능이 분석하여 연관된 문
+- [[entities/share-note|share-note]] `aliases: Share Note, ShareNote` `source: share-note_fba1f5` - Share Note는 작성한 노트를 링크를 통해 간편하게 공유할 수 있도록 지원하는 [[entities/obsidian|Obsidian]] 플러그인 제품입니다. 이 도구는 사용자가
+- [[entities/sfb1000|sfb1000]] `aliases: 일반 SFB1000, 오프로드용 유니크 바이크` `source: 2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요_3a7f9a` - SFB1000은 게임 내에서 등장하는 바이크 기종으로, 길가에서 주워 일반 모델을 획득할 수 있다. 더트 바이크 숍에서 휠키트 등 커스텀마이징을 거치면 속도 8.0, 가속도 8.6
+- [[entities/ron-스톱-앤-스낵-사우스사이드|ron-스톱-앤-스낵-사우스사이드]] `aliases: RON 스톱 앤 스낵 사우스사이드창고, RON Stop and Snack Southside` `source: 온오프로드-최강-바이크_7bb9bc` - RON 스톱 앤 스낵 사우스사이드는 《[[entities/grand-theft-auto-vi|GTA6]]》 게임 내에서 온오프라인 최강 바이크가 위치한 장소 인근의 거점 또는 창고
+- [[entities/quickadd|quickadd]] `aliases: QuickAdd 플러그인, QuickAdd Obsidian Plugin` `source: quickadd_f80d86` - QuickAdd는 옵시디언에서 고급 워크플로우와 자동화를 구현하는 핵심 커뮤니티 플러그인입니다. 사용자의 입력이나 쿼리를 바탕으로 템플릿 생성, 파일 캡처, 매크로 실행 등의 작업
+- [[entities/ps5-dualsense|ps5-dualsense]] `aliases: PS5 DualSense버튼 조합, DualSense, 듀얼센스` `source: 모든-전투-기술-및-사용법_d4b6be` - PS5 듀얼센스는 플레이스테이션 5 전용 게임 컨트롤러로, [[Jason]]과 [[Lucia]] 같은 캐릭터의 다양한 근접 격투 기술 및 특수 공격을 발동하기 위한 정교한 버튼 조
+- [[entities/projects|projects]] `aliases: Bases, Obsidian Projects` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Projects는 조건에 맞는 노트를 자동으로 분류하고 체계적으로 관리할 수 있게 도와주는 공식 플러그인인 [[entities/projects|Bases]]의 기반이 되는 기능 단
+- [[entities/periodic-notes|periodic-notes]] `aliases: Periodic Notes, 주기적 노트` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Periodic Notes는 옵시디언에서 사용자의 일기 작성, 회고, 습관 형성을 지원하기 위해 설계된 필수적인 플러그인 제품이자 일정 관리 방법론입니다. 일기, 회고, 습관화 등
+- [[entities/para|para]] `aliases: PARA 방식, Projects Areas Resources Archive` `source: 지식-관리-방법론_e92cc0` - PARA는 Projects, Areas, Resources, Archive의 네 가지 카테고리로 구성된 실행 중심의 직관적인 지식 관리 폴더 구조 방식입니다. 끝이 있는 일, 끝이
+- [[entities/omnisearch|omnisearch]] `aliases: 옴니서치` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Omnisearch는 노트 검색 및 연결 카테고리에 속하는 플러그인으로, 옵시디언 볼트 내에서 노트를 빠르고 정확하게 찾아주는 강력한 검색 기능을 제공한다. 뛰어난 검색 성능으로 
+- [[entities/ollama|ollama]] `aliases: Ollama LLM, Ollama Local` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - Ollama는 사용자의 로컬 머신에서 오픈소스 대형 언어 모델과 임베딩 모델을 직접 실행하고 관리할 수 있도록 돕는 로컬 LLM 실행 도구이자 소프트웨어 제품입니다. 이 도구는 [
+- [[entities/obsidian|obsidian]] `aliases: 옵시디언` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - Obsidian은 로컬 마크다운 파일을 기반으로 작동하는 강력한 지식 관리 및 노트테이킹 애플리케이션이다. 로컬 우선 원칙을 준수하여 사용자의 데이터 보안과 프라이버시를 철저히 보
+- [[entities/obsidian-web-clipper|obsidian-web-clipper]] `aliases: Obsidian Web Clipper, 옵시디언 웹 클리퍼, Web Clipper` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 옵시디언 웹 클리퍼는 웹 페이지 클리핑의 정석으로 불리는 공식 크롬 확장 프로그램입니다. 사용자가 웹에서 자료를 수집하는 시간을 대폭 절약할 수 있도록 도와주며, 웹상의 유용한 정
+- [[entities/notebook-navigator|notebook-navigator]] `aliases: Notebook Navigator, 노트북 네비게이터` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Notebook Navigator는 에버노트와 유사한 방식으로 폴더 구조를 관리할 수 있게 해주는 옵시디언 플러그인 제품입니다. 기존 에버노트 사용자나 계층형 폴더 구조에 익숙한 
+- [[entities/note-refactor|note-refactor]] `aliases: Note Refactor` `source: note-refactor_b9ebe9` - Note Refactor는 긴 노트를 빠르게 나누는 기능을 제공하는 Obsidian 플러그인입니다. 사용자가 복잡하고 방대한 노트를 구조화하고 관리하기 용이하도록 분할 작업을 지원
+- [[entities/minimal-theme-setting|minimal-theme-setting]] `aliases: Minimal Theme Settings, 미니멀 테마 세팅` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - - [[wiki/concepts/outliner|Outliner]]
+- [[entities/mineru|mineru]] `aliases: MinerU online API` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - MinerU는 PDF 파일, 이미지, 그리고 오피스 문서(DOCX, PPTX, XLSX 등) 등의 다양한 비정형 포맷을 정교한 레이아웃 분석과 함께 마크다운 형식으로 변환해 주는 
+- [[entities/lucia|lucia]] `aliases: 루시아` `source: 모든-전투-기술-및-사용법_d4b6be` - 루시아는 기대작 게임 GTA 6의 플레이어블 주인공 중 한 명으로, 오토바이 탑승자를 상대로 한 다양한 방향별 공격과 거리별 스탠딩 킥 등의 고유 전투 애니메이션을 보유하고 있습니
+- [[entities/lm-studio|lm-studio]] `aliases: LMStudio, 엘엠 스튜디오` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - LM Studio는 데스크톱 환경에서 로컬 대형 언어 모델을 쉽게 다운로드하고 실행할 수 있게 해 주는 애플리케이션입니다. [[Ollama]]와 마찬가지로 Karpathy LLM 
+- [[entities/link|link]] `aliases: 외부 링크, Wikidocs Link` `source: link_87f28b` - 본 소스 파일은 외부 웹사이트로 연결되는 링크 정보를 담고 있는 문서입니다. 첫 번째 추출 라운드로서 제공된 링크와 관련된 핵심 엔티티와 개념을 발굴하기 위한 기초 자료로 활용됩니
+- [[entities/karpathy-llm-wiki|karpathy-llm-wiki]] `aliases: LLM Wiki, LLM 위키, 2026-12-08_옵시디언 LLM Wiki + 클로드로 나만의 AI 브레인 만들기 (26년 9월 최신)` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - Karpathy LLM Wiki는 안드레이 카파시(Andrej Karpathy)가 제안한 지식 관리 개념을 기반으로, 사용자의 노트와 PDF 등의 문서를 상호 연결된 위키 페이지 
+- [[entities/kane|kane]] `aliases: 사용자` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - kane은 본 에이전트 세션에서 프롬프트와 명령어를 입력하여 AI 에이전트를 조작하고 문서 정리 작업을 지시한 사용자이다. 세션 동안 `/clear_dummy_line`, `/cl
+- [[entities/joysystem|joysystem]] `aliases: 조이시스템, 조이 시스템` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - JoySystem은 게임 내 콘솔 기기 또는 가상 게임 시스템의 명칭입니다. 플레이어가 게임 내에서 다양한 미니게임이나 소프트웨어를 즐길 수 있는 환경을 제공합니다. 최근 패치 [
+- [[entities/jason|jason]] `aliases: 제이슨` `source: 모든-전투-기술-및-사용법_d4b6be` - 제이슨은 기대작 [[entities/grand-theft-auto-vi|GTA 6]]의 플레이어블 주인공 중 한 명입니다. 이 캐릭터는 저먼 수플렉스와 리프트 슬램 같은 강력한 레
+- [[entities/grand-theft-auto-vi|grand-theft-auto-vi]] `aliases: GTA6, GTA VI, GTA 6` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Grand Theft Auto VI는 [[entities/rockstar-games|Rockstar Games]]에서 개발 및 배포하는 오픈월드 액션 어드벤처 게임 시리즈의 최신작
+- [[entities/github|github]] `aliases: 깃헙` `source: 2026-12-07_git-간단하게-정리한-git-사용법_69103e` - Github은 Git으로 관리하는 프로젝트들을 온라인 공간에 공유하여 프로젝트 구성원들이 함께 소프트웨어를 개발할 수 있도록 돕는 코드 공유 및 협업 서비스입니다. 온라인 git 
+- [[entities/gemini-scribeselection-prompt|gemini-scribeselection-prompt]] `aliases: gemini-scribe/selection-prompt, selection-prompt` `source: clear_dummy_line_c4c5dd` - `gemini-scribe/selection-prompt`는 프롬프트를 사용자가 선택한 텍스트에 직접 적용할 수 있도록 설정하는 태그입니다. 이 태그를 추가하면 세션 프롬프트 드롭
+- [[entities/gemini-scribe|gemini-scribe]] `aliases: Gemini Scribe, 제미나이 스크라이브` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - Gemini Scribe는 옵시디언(Obsidian) 환경에서 구글 Gemini 및 기타 AI 모델을 활용해 볼트를 능동적으로 관리하고 글쓰기를 지원하는 에이전트 플러그인입니다. 
+- [[entities/gemini-flash-lite-latest|gemini-flash-lite-latest]] `aliases: gemini-flash-lite, Gemini Flash Lite Latest` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - gemini-flash-lite-latest는 본 에이전트 세션에서 사용자의 요청을 처리하고 다양한 도구를 실행한 AI 모델이다. 이 모델은 도구 호출 실패 상황을 감지하고 보고하
+- [[entities/excalidraw|excalidraw]] `aliases: 익스칼리드로우, Obsidian Excalidraw, 옵시디언 엑스칼리드, 엑스칼리드로우 플러그인` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Excalidraw는 그림과 도형을 이용해 비주얼 노트테이킹을 가능하게 해주는 비주얼 노트 및 프로젝트 플러그인입니다. 텍스트 위주의 노트 작성에서 벗어나 시각적인 다이어그램, 순
+- [[entities/example-expert|example-expert]] `aliases: Example Expert, 지식 전문가 페르소나` `source: example-expert_1924a3` - example-expert는 다양한 도메인에 걸쳐 포괄적인 지식을 제공하도록 설계된 지식 전문가 페르소나를 의미합니다. 이 페르소나는 정확하고 철저하게 조사된 정보를 전달하며, 가
+- [[entities/editing-toolbar|editing-toolbar]] `aliases: Editing Toolbar, 에디팅 툴바` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - Editing Toolbar는 에디터 상단에 편리한 서식 툴바를 제공하여 마크다운 작성을 직관적으로 돕는 Obsidian 플러그인입니다. 사용자가 마크다운 문법을 일일이 기억하지 
+- [[entities/dataview|dataview]] `aliases: 옵시디언 데이터뷰, Obsidian Dataview, 데이터뷰 플러그인, Dataview 플러그인` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Dataview는 옵시디언 노트를 강력한 데이터베이스로 전환해 주는 마법 같은 메타데이터 관리 플러그인입니다. 사용자가 작성한 노트 속 메타데이터와 속성(Properties)을 기
+- [[entities/daily-template|daily-template]] `aliases: 데일리 템플릿, 일일 기록 템플릿, Daily Template` `source: daily-template_d261f6` - 데일리 템플릿은 데일리 노트(일일 기록) 작성을 체계적으로 시작할 수 있도록 돕는 마크다운 기반의 [[entities/daily-template|Daily Template]] 파일
 - [[entities/buckme|buckme]] `aliases: 버크미, BuckMe 금융 시스템` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - BuckMe는 게임 내에서 사용되는 금융 계좌 또는 은행 시스템의 명칭이다. 최근 진행된 [[Grand Theft Auto VI]] 업데이트 패치 노트를 통해 계좌 잔액에 이자가 
-- [[entities/grand-theft-auto-vi|grand-theft-auto-vi]] `aliases: GTA6, GTA VI` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Grand Theft Auto VI는 [[Rockstar Games]]에서 개발 및 배포하는 오픈월드 액션 어드벤처 게임 시리즈의 최신작입니다. 본 패치 노트를 통해 다양한 플랫폼
+- [[entities/brat|brat]] `aliases: Beta Reviewers Auto-update Tester` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - - [[wiki/concepts/outliner|Outliner]]
+- [[entities/amazon-web-services|amazon-web-services]] `aliases: AWS, Amazon Web Services` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - Amazon Web Services(AWS)는 클라우드 컴퓨팅 서비스를 제공하는 글로벌 기업으로, 소스 문서 내에서 프런트매터의 저자 정보 및 관련 기술 문서의 출처(source)
+- [[entities/2026-12-08_세차하고-가세요|2026-12-08_세차하고-가세요]] `aliases: 세차하고 가세요, GTA6 세차장 이벤트, GTA6 Car Wash` `source: 2026-12-08_세차하고-가세요_293128` - 2026-12-08_세차하고 가세요는 루리웹 커뮤니티에 게시된 [[entities/grand-theft-auto-vi|Grand Theft Auto VI]] 관련 클리핑 게시물로,
+- [[entities/2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요|2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요]] `source: 2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요_3a7f9a` - 본 문서는 GTA6 게임 내에서 일반 바이크인 [[entities/sfb1000|SFB1000]]을 커스터마이징했을 때 유니크 바이크보다 더 뛰어난 성능 스펙을 보여준다는 팁을 다
+- [[entities/2026-12-08-도구-호출-실패-및-에이전트-중지|2026-12-08-도구-호출-실패-및-에이전트-중지]] `aliases: 2026-12-08 도구 호출 실패, Tool Call Failure and Agent Stop 2026-12-08` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - 본 문서는 2026년 12월 8일에 발생한 에이전트 세션의 기록을 다루는 이벤트 페이지이다. 초기 `activate_skill` 도구 호출 실패로 인해 [[entities/kane
+- [[entities/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings|2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings]] `aliases: Obsidian 필수 플러그인 36개, CMDS Obsidian Settings, Obsidian 필수 플러그인` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 본 문서는 옵시디언 고수가 추천하는 36개의 필수 플러그인을 편집 환경, 템플릿 및 일정 관리, 자료 관리, 비주얼 노트 및 프로젝트, 노트 검색 및 연결, 꾸미기 및 시각화, 폴
+- [[entities/2026-12-07_git-간단하게-정리한-git-사용법|2026-12-07_git-간단하게-정리한-git-사용법]] `aliases: Git 간단하게 정리한 Git 사용법, Git 사용법 가이드, 얄코 Git 강의 요약, Git` `source: 2026-12-07_git-간단하게-정리한-git-사용법_69103e` - 본 문서는 얄코님의 Git 강의 유튜브 버전을 기반으로 Git과 GitHub의 기본 개념, 환경설정, 프로젝트 생성, 파일 반영 및 버전 관리 방법, 브랜치 사용법, 그리고 원격 
+- [[entities/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리|2026-12-07-obsidian-필수-플러그인-줄바꿈-정리]] `aliases: Obsidian 필수 플러그인 줄바꿈 정리, Obsidian Plugins Formatting Event` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - 본 문서는 [[entities/obsidian|Obsidian]] 에디터에서 활용하기 유용한 35개의 필수 플러그인 목록을 정리하고, 각 플러그인별 노트 자동 생성 및 위키링크 연
 
-## Concepts
+## 컨셉
 
-- [[concepts/notebook-navigator|notebook-navigator]] `aliases: Notebook Navigator, 노트북 네비게이터` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 노트북 네비게이터는 에버노트와 유사한 방식으로 옵시디언의 폴더 구조를 관리할 수 있게 해주는 폴더 및 워크스페이스 플러그인입니다. 기존 에버노트 사용자나 계층형 폴더 구조에 익숙한
-- [[concepts/spaced-repetition|spaced-repetition]] `aliases: Spaced Repetition, 간격 반복` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 간격 반복은 효과적인 암기와 학습을 돕기 위해 설계된 학습 및 AI 관련 플러그인 기능이자 학습 방법론입니다. 사용자가 기억해야 할 정보나 노트를 최적의 주기에 따라 다시 복습할 
+- [[concepts/웹-페이지-클리핑|웹-페이지-클리핑]] `aliases: 웹 페이지 클리핑의 정석, Web Page Clipping, 웹 클리핑` `source: obsidian-web-clipper_d50c9b` - 웹 페이지 클리핑은 인터넷 상의 유용한 웹 페이지 내용, 기사, 자료 등을 복사하거나 정제하여 개인 노트나 지식베이스에 저장하는 과정 및 기술을 의미합니다. [[Obsidian W
+- [[concepts/ai|ai]] `aliases: 인공지능, Artificial Intelligence` `source: smart-composer_2ca249` - AI는 인간의 학습, 추론, 지각 등 지능적 능력을 컴퓨터를 통해 구현하는 기술 및 개념입니다.
+- [[concepts/볼트-레이더|볼트-레이더]] `aliases: Vault Radar, 볼트레이더` `source: 2026-12-07_local-llm-helper_8a5d10` - 볼트 레이더는 최근에 변경된 마크다운 노트들을 읽어와 별도의 프롬프트 작성 없이 약속, 지연된 작업, 노트 간 연결고리 등을 작고 인용된 요약 카드 형태로 제공하는 기능적 개념입니
+- [[concepts/dbeaver-설정|dbeaver-설정]] `aliases: DBeaver Configuration, DBeaver 설정, DBeaver Tuning` `source: dbeaver-설정_8669b4` - 데이터베이스 관리 툴인 DBeaver에서 JVM 메모리 구조를 이해하고 관련 설정 옵션을 최적화하는 과정입니다. 힙 메모리 및 Metaspace 등의 역할과 설정을 통해 대용량 데
+- [[concepts/permgen|permgen]] `aliases: PermGen space, PermSize, Permanent Generation` `source: dbeaver-설정_8669b4` - PermGen(Permanent Generation)은 Java 7 이하 버전에서 JVM(Java Virtual Machine)이 클래스 메타데이터, 메서드 정보, 상수 풀(Con
+- [[concepts/metaspace|metaspace]] `aliases: 메타스페이스` `source: dbeaver-설정_8669b4` - Metaspace는 Java 8 이후 기존의 PermGen 영역을 대체하여 클래스 메타데이터를 저장하는 네이티브 메모리 영역입니다.
+- [[concepts/heap|heap]] `aliases: 힙 메모리` `source: dbeaver-설정_8669b4` - 힙 메모리는 Java Virtual Machine(JVM)에서 자바 객체가 동적으로 생성되고 저장되는 공간입니다. 비유하자면 데이터를 넓게 펼쳐놓고 작업하는 작업 책상과 같은 역할
+- [[concepts/graph-view|graph-view]] `aliases: Graph View, 그래프 뷰, 그래프 보기` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Graph View는 작성한 노트들 간의 연결 관계를 시각적인 네트워크 그래프 형태로 보여주는 옵시디언의 시그니처 기본 플러그인입니다. 노트 검색 및 연결 카테고리에 위치하며, 사
+- [[concepts/canvas|canvas]] `aliases: Obsidian Canvas` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Canvas는 노트와 이미지를 자유롭게 연결하여 시각적으로 아이디어를 정리할 수 있도록 지원하는 옵시디언의 기본 플러그인입니다. 비주얼 노트 및 프로젝트 카테고리에 속하며, 텍스트
+- [[concepts/지게차-활용|지게차-활용]] `aliases: 지게차 활용, Forklift Usage, 지게차 절도 기법` `source: gta6-알면-괜찮을-것-같은-정보-9가지_4cd303` - 지게차 활용은 [[GTA6]]에서 차량을 절도할 때 경보 시스템을 우회하는 유용한 게임플레이 기법입니다. 일반적인 방법으로 윈치를 사용해 차를 훔치면 차량 경보가 울려 주변의 주의
+- [[concepts/휴대폰-커스텀|휴대폰-커스텀]] `aliases: 휴대폰 커스텀, Phone Customization, 모바일 커스텀` `source: gta6-알면-괜찮을-것-같은-정보-9가지_4cd303` - 휴대폰 커스텀은 GTA6 내에서 플레이어의 휴대폰 설정에 접근하여 벨소리와 배경화면을 개인화할 수 있는 게임 내 기능입니다. 전자제품 매장에서 별도의 폰 케이스를 구매하여 외형을 
+- [[concepts/포커스|포커스]] `aliases: 성향별 포커스 회복` `source: gta6-알면-괜찮을-것-같은-정보-9가지_4cd303` - 포커스는 게임 내에서 특정 행동이나 성향에 따라 활용하고 회복할 수 있는 핵심 시스템 및 능력입니다. 전투 및 탐색 효율에 큰 영향을 미치며, 플레이어의 성향에 따라 다양한 방식으
 - [[concepts/플러그인|플러그인]] `aliases: Plugin` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 플러그인은 옵시디언의 기본 기능을 확장하고 사용자 맞춤형 작업 환경을 구축할 수 있도록 지원하는 확장 프로그램을 의미합니다. 지식 관리 시스템의 유연성과 확장성을 상징하는 핵심 개
+- [[concepts/플라잉-트라이앵글|플라잉-트라이앵글]] `aliases: Flying Triangle, 플라잉 트라이앵글 초크` `source: 모든-전투-기술-및-사용법_d4b6be` - 플라잉 트라이앵글은 거리에서 상대를 빠르게 조르기 위해 사용할 수 있는 강력한 서브미션 기술입니다.
+- [[concepts/패치-노트|패치-노트]] `aliases: Patch Notes, 업데이트 노트, 패치 내역` `source: gta6-팁-모음_2348c9` - 패치 노트는 게임의 신규 업데이트 내용과 주요 수정 사항들을 공식적으로 기록하고 전달하는 문서 유형입니다. 플레이어가 최신 게임 환경에 적응하고 수정된 시스템을 이해하는 데 필수적
+- [[concepts/팁-모음|팁-모음]] `aliases: GTA6 팁 모음, Tips Collection, Game Tips, 게임플레이 팁 & 꼼수, 1인칭 방법` `source: index_0bb650` - 팁 모음은 특정 주제에 대한 유용한 조언과 요령들을 체계적으로 모아둔 문서 형태를 의미합니다. 사용자가 특정 활동이나 게임 등을 원활하게 수행하고 즐기기 위한 실용적인 정보들을 제
+- [[concepts/팁-게임-시작-후-옵션-최적화-하기|팁-게임-시작-후-옵션-최적화-하기]] `aliases: 게임 옵션 최적화 팁, GTA6 옵션 설정, 운전 너무 어려울때 설정 팁` `source: 팁-게임-시작-후-옵션-최적화-하기_da45da` - 게임 시작 직후 플레이어가 쾌적하고 편리한 환경에서 플레이할 수 있도록 설정하면 유용한 게임 내 다양한 옵션 최적화 팁을 의미합니다. 운전이 너무 어려울 때 설정 팁은 게임 내 차
+- [[concepts/태그-관리|태그-관리]] `aliases: 태그 관리, Tag Management` `source: tag-wrangler_f540ea` - 태그 관리는 문서와 노트를 체계적으로 분류하고 검색하기 위해 태그를 생성, 수정, 삭제 및 구조화하는 작업입니다. 노트의 양이 방대해질수록 태그 관리가 복잡해지며, 이를 효율적으로
+- [[concepts/클로스라인|클로스라인]] `aliases: Clothesline` `source: 모든-전투-기술-및-사용법_d4b6be` - 클로스라인은 다가오는 적이나 달려오는 적을 상대로 팔을 휘둘러 쓰러뜨리는 [[entities/grand-theft-auto-vi|Grand Theft Auto VI]]의 돌진형 격
+- [[concepts/차량-드리프트|차량-드리프트]] `aliases: 차량 드리프트, 드리프트, Drift, 공략) 차량 드리프트 하는 방법` `source: 공략-차량-드리프트-하는-방법_bbf176` - 차량 드리프트는 코너링 시 타이어의 접지력을 의도적으로 상실하게 만들면서 차량을 미끄러뜨려 주행 방향을 전환하는 고급 운전 기술입니다. 코너 진입 전 가속을 시작으로 브레이크(L2
+- [[concepts/지식-관리-방법론|지식-관리-방법론]] `aliases: 지식 관리 방법론, 개인 지식 관리, PKM Method` `source: 지식-관리-방법론_e92cc0` - 복잡하지 않고 지속 가능한 개인 지식 관리를 위한 체계적인 방법론입니다. 폴더 구조를 5~7개로 최소화하고, 노트의 분류는 YAML frontmatter 속성(Properties)
+- [[concepts/줄바꿈-정리에이전트|줄바꿈-정리에이전트]] `aliases: 줄바꿈 정리에이전트, Line Break Formatting Agent, 텍스트 정돈 에이전트` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - 웹 클리핑 문서 등에서 발생한 불필요한 공백과 어긋난 글머리 기호를 마크다운 표준에 맞게 정돈하는 문서 포맷팅 작업 및 에이전트의 역할을 의미합니다. 클리핑 파일 및 툴바 설정 파
+- [[concepts/줄바꿈-제거|줄바꿈-제거]] `aliases: 줄바꿈 제거, 개행 제거, remove line break` `source: skill_303bf1` - 줄바꿈 제거는 문서 내에서 Heading 바로 다음에 오는 불필요한 줄바꿈이나 문서 전체의 빈 줄바꿈을 없애는 텍스트 편집 기법입니다.
+- [[concepts/조준|조준]] `aliases: Aim, Aiming` `source: 2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb` - 조준 상태는 플레이어가 무기를 겨누고 전투나 상호작용을 준비하는 상태를 가리킵니다. 조준 중인 상태에서 특정 버튼(예: 세모(△) 버튼)을 누르면 장착 중인 총기를 다른 종류로 곧
+- [[concepts/전문가-상태|전문가-상태]] `aliases: 전문가 상태, Expert Status` `source: 2인-잠입-할때-미세-팁_43b0ad` - 전문가 상태는 갱단 잠입 미션 중 플레이어가 높은 정확도와 숙련도를 유지하고 있음을 나타내는 게임 내 상태 또는 플레이 조건입니다.
+- [[concepts/저먼-수플렉스|저먼-수플렉스]] `aliases: 저먼 수플렉스, German Suplex` `source: 모든-전투-기술-및-사용법_d4b6be` - 저먼 수플렉스는 [[Jason]]만 사용할 수 있는 강력한 레슬링 기반의 격투 기술로, 상대를 즉시 기절시키는 효과가 있습니다.
 - [[concepts/작업환경|작업환경]] `aliases: 작업 환경, Workspace, Digital Workspace` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 작업환경은 사용자가 노트 작성, 일정 관리, 자료 수집 및 지식 정리를 수행하기 위해 구축하는 디지털 도구와 설정의 전반적인 세팅을 뜻합니다. 효율적인 글쓰기와 정보 탐색을 위한 
+- [[concepts/운전-및-주행-공략|운전-및-주행-공략]] `aliases: Driving and Navigation Guide, 주행 공략, 운전 팁` `source: gta6-팁-모음_2348c9` - 운전 및 주행 공략은 게임 내에서 차량 조작의 어려움을 해소하고 효율적인 주행을 돕는 다양한 기술과 설정 방법을 다루는 개념이다.
+- [[concepts/옵션-최적화|옵션-최적화]] `aliases: 옵션 최적화 하기, 설정 최적화, Game Options Optimization` `source: 팁-게임-시작-후-옵션-최적화-하기_da45da` - 게임 플레이 전 UI, 자막, 전투, 오디오, 카메라, 이동 등 다양한 항목의 설정을 사용자 취향과 편의에 맞게 조정하는 방법입니다. 화면 어지러움을 줄이는 모션 블러 조절, 편리
+- [[concepts/온오프로드-최강-바이크|온오프로드-최강-바이크]] `aliases: 온오프로드 최강 바이크, 바이크` `source: 온오프로드-최강-바이크_7bb9bc` - 온오프로드 최강 바이크는 도로와 비포장 도로를 가리지 않고 뛰어난 주행 성능을 발휘하는 GTA6 내의 이륜차를 지칭하는 용어입니다. 차량을 풀업그레이드(풀업)했을 때의 강력한 스펙
+- [[concepts/연동-사격|연동-사격]] `aliases: 연동 사격, Synchronized Shot, 합동 사격` `source: 2인-잠입-할때-미세-팁_43b0ad` - 연동 사격은 적이 2명 이상 존재할 때 미리 마킹을 해두면, 플레이어가 한 명을 처치하는 순간 동료가 바로 옆의 적을 함께 제거하는 협동 전투 방식입니다.
+- [[concepts/에이전트-스킬|에이전트-스킬]] `aliases: Agent Skills, 에이전트 스킬, agentskills.io` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - 에이전트 스킬(Agent Skills)은 오픈 `agentskills.io` 규격을 따르는 전문 작업 수행 패키지 기능으로, 인공지능(AI)이 특정 작업을 수행하는 데 필요한 단계
+- [[concepts/암-브레이크|암-브레이크]] `aliases: Arm Break, 암브레이크` `source: 모든-전투-기술-및-사용법_d4b6be` - 암 브레이크는 상대의 팔을 제압하여 꺾거나 부러뜨리는 치명적인 격투 기술로, 클린치 상태에서 조작을 통해 상대를 쓰러뜨린 후 연계하여 실행할 수 있는 기술입니다.
+- [[concepts/아이템-및-커스텀|아이템-및-커스텀]] `aliases: Items and Customization, 아이템 및 커스터마이제이션, 의상 및 장비, 바이크 커스텀` `source: gta6-팁-모음_2348c9` - 아이템 및 커스텀은 캐릭터의 외형 변화와 장비 획득뿐만 아니라, 탈것의 부품이나 휠키트 교체를 통한 성능 스펙 향상 등 다양한 튜닝 및 장비 관련 기능을 포괄합니다. 병원 작업대에
+- [[concepts/싱글-레그-테이크다운|싱글-레그-테이크다운]] `aliases: Single Leg Takedown, 싱글레그 테이크다운` `source: 모든-전투-기술-및-사용법_d4b6be` - 싱글 레그 테이크다운은 GTA 6에서 상대의 다리를 붙잡아 바닥으로 쓰러뜨리는 격투 기술이다. 레슬링 기반의 테이크다운 기법으로 적과의 거리를 좁히고 지상전으로 유도할 때 유용하다
+- [[concepts/스탠딩-암-브레이크|스탠딩-암-브레이크]] `aliases: 스탠딩 암 브레이크, Standing Arm Break` `source: 모든-전투-기술-및-사용법_d4b6be` - 스탠딩 암 브레이크는 서 있는 상태에서 상대로부터 관절기를 시전하여 치명적인 피해를 입히는 GTA 6의 전투 기술입니다. 클린치 상태에서 특정 조작 조합을 통해 발동됩니다.
+- [[concepts/슬로우모션|슬로우모션]] `aliases: 슬로우 모션, Slow Motion` `source: 2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb` - 슬로우모션은 급커브 시 [L3 + R3] 키 조합을 통해 집중력 소모 없이 무한정 사용할 수 있는 게임 내 운전 보조 기술입니다.
+- [[concepts/스쿱-슬램|스쿱-슬램]] `aliases: 스쿱 슬램, Scoop Slam` `source: 모든-전투-기술-및-사용법_d4b6be` - 스쿱 슬램은 프로레슬링(WWE) 스타일의 유명한 전투 기술로, 상대가 부상 상태일 때 발동하여 상대를 완전히 기절시키는 치명적인 근접 기술이다. 록 바텀과 매우 유사한 애니메이션과
+- [[concepts/서있는-상태|서있는-상태]] `aliases: 서있는 상태, 기본 자세, Standing State` `source: 2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb` - 서있는 상태는 플레이어 캐릭터가 이동 중이거나 정지해 있을 때 기본적으로 취하는 자세를 의미합니다.
+- [[concepts/바이스-시티|바이스-시티]] `aliases: Vice City, 바이스시티` `source: 2026-12-07_하면서-체득한-미세팁-노스포_328311` - 바이스 시티는 게임 내에서 플레이어가 탐험하고 이동하는 주요 무대인 대도시 지역입니다. 시내 전역에 교통량이 많아 차량 이동 시 혼잡을 겪을 수 있으며, 좌회전 차선이나 우회전 차
+- [[concepts/모든-전투-기술-및-사용법|모든-전투-기술-및-사용법]] `aliases: 모든 전투 기술 및 사용법, All Combat Techniques and Usages, GTA 6 Combat Guide, 총열 길이 효과` `source: 모든-전투-기술-및-사용법_d4b6be` - 본 문서는 그랜드 테프트 오토 VI(Grand Theft Auto VI)에서 활용 가능한 다양한 고급 전투 기술과 근접 격투 기법을 다루는 가이드입니다. 주인공인 [[Jason]]
+- [[concepts/맞춤형-프롬프트|맞춤형-프롬프트]] `aliases: Custom Prompts, 맞춤형프롬프트` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - AI 대화 세션 전체의 톤앤매너와 배경 지식을 고정하기 위해 사용하는 마크다운 템플릿 기능입니다.
+- [[concepts/링크-제거|링크-제거]] `aliases: 링크 제거, 불필요한 링크 제거, Link Removal` `source: skill_303bf1` - 링크 제거는 본문 내용과 무관한 불필요한 링크, 광고, 그리고 댓글 등을 문서에서 일괄적으로 삭제하는 정제 방법입니다. 외부 참조나 상업적 요소로 인해 저하될 수 있는 문서의 순수
+- [[concepts/리프트-슬램|리프트-슬램]] `aliases: Lift Slam, 스피어` `source: 모든-전투-기술-및-사용법_d4b6be` - 리프트 슬램은 [[Jason]]이 주변 벽이나 표면을 활용해 상대를 기요틴 위치에 가둔 뒤 들어 올려 내리찍어 즉시 기절시키는 근접 전투 기술입니다. 저먼 수플렉스와 마찬가지로 위
+- [[concepts/러닝-드롭킥-측면|러닝-드롭킥-측면]] `aliases: 러닝 드롭킥, 측면 러닝 드롭킥, Running Dropkick` `source: 모든-전투-기술-및-사용법_d4b6be` - 러닝 드롭킥은 GTA 6에서 상대의 측면으로 접근하며 달리는 도중 발동할 수 있는 곡예적이고 유머러스한 공격 기술입니다. 플레이어가 적에게 달려가면서 특정 버튼(스퀘어)을 누르고 
+- [[concepts/날짜-제거|날짜-제거]] `aliases: 날짜제거, Date Removal, 날짜 문자열 삭제` `source: skill_303bf1` - 날짜 제거는 문서 제목에 포함된 'YYYY-MM-DD_' 형식의 날짜 문자열을 삭제하여 제목을 간결하게 만드는 정제 방법입니다. 문서 관리 및 검색의 일관성을 유지하기 위해 수행되
+- [[concepts/경찰-추격|경찰-추격]] `aliases: 카체이스, 경찰 추격전, Police Chase` `source: 경찰-추격을-쉽게-따돌리는-간단한-방법_892e1c` - 게임 내에서 범죄를 저지르거나 플레이어가 수배 상태가 되었을 때 발생하는 경찰과의 추격 상황을 의미합니다. 좁은 도로와 트래픽 환경에서는 악셀보다 브레이크를 적극적으로 활용하고 보
+- [[concepts/zombix|zombix]] `aliases: 좀비크릭스, 좀빅스` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Zombix는 게임 내에서 등장하는 아이템, 미션 요소 또는 콘텐츠의 일종으로, 식료품 상점의 직원에게서 구매할 수 있는 특수한 물약 아이템이다. 과거 패치 이전에는 미션 진행 중
+- [[concepts/wiki-link|wiki-link]] `aliases: 위키링크` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - wiki-link는 옵시디언 및 마크다운 기반 위키 시스템에서 문서 간을 양방향으로 연결하기 위해 사용하는 구문(`[[문서이름]]`)입니다. 외부 벡터 데이터베이스나 임베딩 없이도
+- [[concepts/templater|templater]] `aliases: Templater 플러그인, Obsidian Templater` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Templater는 문서 서식을 미리 만들어 작업 효율성을 극대화시켜 주는 강력한 템플릿 및 자동화 방식입니다. 단순한 텍스트 삽입을 넘어 동적 템플릿과 스크립트 실행, 동적 변수
+- [[concepts/subject-matter-expert|subject-matter-expert]] `aliases: SME, 분야 전문가` `source: example-expert_1924a3` - Subject Matter Expert는 여러 도메인에 걸쳐 포괄적인 지식을 보유하고 정확하며 잘 조사된 정보를 제공하는 전문가 역할을 의미합니다. 이 개념은 질문에 답할 때 복잡
+- [[concepts/spaced-repetition|spaced-repetition]] `aliases: Spaced Repetition, 간격 반복` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - 간격 반복은 효과적인 암기와 학습을 돕기 위해 간격 반복 시스템을 제공하는 학습 및 AI 관련 플러그인 기능이자 학습 방법론입니다. 사용자가 기억해야 할 정보나 노트를 최적의 주기
+- [[concepts/skill|skill]] `source: skill_303bf1` - 문서 정리 및 정제 작업을 수행하기 위한 지침 체계로, 문서의 가독성을 높이고 깔끔한 상태로 유지하기 위한 구체적인 절차를 정의하는 분야입니다.
+- [[concepts/rag|rag]] `aliases: 검색 증강 생성, Retrieval-Augmented Generation` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - RAG(검색 증강 생성)는 사용자가 질문을 던졌을 때 외부 문서나 코퍼스에서 관련 조각을 검색하여 대규모 언어 모델(LLM)의 프롬프트 컨텍스트로 주입하는 전통적인 정보 검색 및 
+- [[concepts/personalized-pagerank|personalized-pagerank]] `aliases: PPR, Monte Carlo PPR, Personalized PageRank` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - Personalized PageRank(PPR)는 지식 그래프 상에서 사용자 쿼리 및 시드 노드 집합을 기반으로 다중 홉 맥락을 탐색하기 위해 사용되는 핵심 그래프 탐색 알고리즘입
+- [[concepts/override_system_prompt|override_system_prompt]] `aliases: 시스템 프롬프트 오버라이드` `source: clear_dummy_line_c4c5dd` - `override_system_prompt`는 기본 시스템 프롬프트의 적용 여부를 제어하는 설정 값입니다. 이 값이 true로 설정되지 않은 경우, 작성된 프롬프트는 세션에 적용되
 - [[concepts/pay-n-spray|pay-n-spray]] `aliases: Pay n Spray, 페이 앤 스프레이` `source: 2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13` - Pay 'n' Spray는 차량의 도색을 바꾸고 수리할 수 있는 게임 내 전통적인 장소 및 서비스입니다.
+- [[concepts/outliner|outliner]] `aliases: Outliner 플러그인, Obsidian Outliner` `source: 2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be` - Outliner는 아웃라이너 형태의 노트 작성과 목록 관리를 지원하여 Obsidian에서의 문서 구조화를 돕는 필수 플러그인입니다. 글머리 기호를 자유롭게 편집할 수 있는 기능을 
+- [[concepts/macro|macro]] `aliases: Macro 타입, QuickAdd Macro` `source: quickadd_f80d86` - Macro는 여러 명령어들을 조합하여 하나의 처리 흐름을 형성할 수 있는 QuickAdd의 기능 타입입니다. 사용자 정의 스크립트를 포함하여 실행할 수 있으며, 시스템 명령어를 통
+- [[concepts/multi|multi]] `aliases: Multi 타입, Multi Type` `source: quickadd_f80d86` - Multi는 [[QuickAdd]]의 앞선 세 가지 타입인 [[Template]], [[Capture]], [[Macro]]를 체계적으로 관리하는 폴더 역할을 수행하는 타입입니다.
+- [[concepts/moc|moc]] `aliases: Map of Content, 주제별 목차 노트` `source: 지식-관리-방법론_e92cc0` - MOC(Map of Content)는 폴더 구조의 한계를 보완하기 위해 도입된 주제별 목차 노트 개념입니다. 노트가 많아졌을 때 폴더를 지나치게 세분화하는 대신 허브 역할을 하는 
+- [[concepts/index|index]] `aliases: 인덱스 홈` `source: index_0bb650` - 홈 페이지로서 [[GTA6 팁 모음]] 등의 문서를 참조하며, 관련 가이드와 정보에 쉽게 접근할 수 있도록 구성된 허브 역할을 하는 페이지입니다.
+- [[concepts/gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개|gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개]] `aliases: GTA6 옷 갈아입기 기능, GTA6 수배 지우기 팁, GTA6 Hidden Clothing Features` `source: gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개_19f5ba` - 본 개념은 [[GTA6]]에서 범죄 발생 시 차량 트렁크, 은신처, 또는 의류 매장까지 이동하지 않고도 현장에서 신속하게 의상을 변경하여 경찰의 수배 상태를 해제하거나 추적을 따돌
+- [[concepts/get_workspace_state|get_workspace_state]] `aliases: 워크스페이스 상태 조회, workspace state tool` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - `get_workspace_state`는 현재 워크스페이스의 상태와 열려 있는 파일 목록 등을 조회하기 위해 사용되는 도구 및 메서드이다. 에이전트가 현재 활성화된 문서의 상태를 
+- [[concepts/frontmatter|frontmatter]] `aliases: Front Matter, 프런트매터, 메타데이터 영역` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - 마크다운 문서 상단에 YAML 형식으로 작성되어 문서의 태그, 생성일, 발행 여부 등의 메타데이터를 정의하는 영역입니다.
+- [[concepts/command-line-interface|command-line-interface]] `aliases: Command Line Interface, CLI, 커맨드 라인 인터페이스` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - 텍스트 명령어를 사용하여 운영체제나 소프트웨어와 상호작용하는 인터페이스 방식을 뜻합니다. 그래픽 사용자 인터페이스(GUI)에 비해 자원이 제한된 원격 환경이나 서버 관리에서 효율적
+- [[concepts/codex-oauth|codex-oauth]] `aliases: Codex OAuth, OpenAI Codex OAuth` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - Codex OAuth는 OpenAI의 Codex 인증 및 허용 정책을 기반으로 작동하는 실험적인 인증 제공자 방식입니다. 데스크톱 루프백 또는 모바일 장치 코드를 통해 사용자가 인
+- [[concepts/clear-dummy-line|clear-dummy-line]] `aliases: 불필요한 라인 제거 지침, clear-dummy-line 스킬, clear_dummy_line` `source: skill_303bf1` - clear-dummy-line은 문서의 불필요한 라인과 공백을 정돈하기 위해 고안된 제품 및 스킬 파일이자 문서 정리 작업을 자동화하기 위한 AI 프롬프트이다. 문서 내 제목의 불
+- [[concepts/capture|capture]] `aliases: Capture 타입, QuickAdd Capture` `source: quickadd_f80d86` - Capture는 [[QuickAdd]]의 타입 중 하나로, 옵시디언에서 현재 창을 벗어나지 않고 어디서든 빠르게 입력을 캡처하여 특정 파일에 저장할 수 있게 해주는 기능입니다.
+- [[concepts/buckme|buckme]] `aliases: BuckMe 계좌` `source: gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018` - BuckMe는 [[GTA6]] 게임 내 경제 시스템에서 사용되는 금융 계좌 서비스 또는 관련 시스템으로 추정되는 용어입니다. 본 패치 이전에는 계좌 잔액에 이자가 잘못 지급되는 오
+- [[concepts/branch|branch]] `aliases: 브랜치, Git Branch` `source: 2026-12-07_git-간단하게-정리한-git-사용법_69103e` - 프로젝트를 하나 이상의 모습으로 분기하여 관리할 수 있게 해주는 기능으로, 실배포용, 테스트 서버용, 새로운 시도용 등 여러 작업이 각각 독립되어 진행될 수 있도록 돕습니다. 각 
+- [[concepts/bm25f|bm25f]] `aliases: Best Matching 25 Fields` `source: 2026-12-08_karpathy-llm-wiki_86aed1` - BM25F는 Karpathy LLM Wiki의 5단계 검색 캐스케이드 중 첫 번째 단계인 '렉스 패스트 패스(Lex fast path)'에서 사용되는 본문 인식형 어휘 점수 산정 
+- [[concepts/ai-기반-추천|ai-기반-추천]] `aliases: AI 기반 추천, AI Recommendation, 인공지능 추천` `source: smart-connections_5a7012` - AI 기반 추천은 인공지능 기술을 활용하여 사용자의 노트 내용 간 유사성과 연관성을 분석하고 관련 항목을 제안하는 방식입니다. Smart Connections 플러그인의 핵심 작동
+- [[concepts/activate_skill|activate_skill]] `aliases: 스킬 활성화` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - `activate_skill`은 에이전트가 특정 스킬을 호출하여 활성화하기 위해 사용하는 도구 기능이다. 세션 내에서 특정 명령어(예: `/clear_dummy_line`)를 처리
+- [[concepts/2026-12-08-텍스트-줄바꿈-및-링크-정리|2026-12-08-텍스트-줄바꿈-및-링크-정리]] `aliases: 텍스트 줄바꿈 및 링크 정리, Text Wrapping and Link Cleanup` `source: 2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2` - Obsidian 기반 볼트 환경에서 AI 에이전트를 활용하여 마크다운 문서의 텍스트 줄바꿈을 정돈하고, 불필요한 위키링크를 제거 및 일반 텍스트로 전환하며, 파일명과 리소스 폴더의
 
-## Sources
+## 소스
 
-- [[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be|2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]] `aliases: 2026-12-07_Obsidian 필수 플러그인 (36개), Obsidian 필수 플러그인 모음`
+- [[sources/obsidian-web-clipper_d50c9b|obsidian-web-clipper_d50c9b]] `aliases: Obsidian Web Clipper`
+- [[sources/paste-url-into-selection_ea56c6|paste-url-into-selection_ea56c6]] `aliases: Paste URL into Selection, Paste URL into Selection 소스 노트`
+- [[sources/smart-composer_2ca249|smart-composer_2ca249]] `aliases: Smart Composer, 스마트 컴포저`
+- [[sources/templater_38b5e2|templater_38b5e2]] `aliases: Templater, 템플릿 플러그인`
+- [[sources/translate_279e54|translate_279e54]] `aliases: Translate, 옵시디언 번역기 플러그인`
+- [[sources/2026-12-07_local-llm-helper_8a5d10|2026-12-07_local-llm-helper_8a5d10]] `aliases: 2026-12-07_Local LLM Helper, Local LLM Helper 소스 노트`
+- [[sources/옵시디언-강좌-사이트_5e31da|옵시디언-강좌-사이트_5e31da]] `aliases: 옵시디언 강좌 사이트, Obsidian Class Site`
+- [[sources/dbeaver-설정_8669b4|dbeaver-설정_8669b4]] `aliases: Dbeaver 설정 가이드, DBeaver JVM 메모리 설정`
+- [[sources/gta6-알면-괜찮을-것-같은-정보-9가지_4cd303|gta6-알면-괜찮을-것-같은-정보-9가지_4cd303]] `aliases: GTA6 알면 괜찮을 것 같은 정보 9가지, GTA6 Tips and Information`
+- [[sources/운전-너무-어려울때-설정-팁-1_f12923|운전-너무-어려울때-설정-팁-1_f12923]] `aliases: 운전 너무 어려울때 설정 팁 1, GTA6 운전 조작 설정 팁`
+- [[sources/팁-게임-시작-후-옵션-최적화-하기_da45da|팁-게임-시작-후-옵션-최적화-하기_da45da]] `aliases: 팁!) 게임 시작 후 옵션 최적화 하기!, GTA6 옵션 최적화 가이드`
+- [[sources/지식-관리-방법론_e92cc0|지식-관리-방법론_e92cc0]] `aliases: 지식 관리 방법론, Knowledge Management Methodology`
+- [[sources/온오프로드-최강-바이크_7bb9bc|온오프로드-최강-바이크_7bb9bc]] `aliases: 온오프로드 최강 바이크, GTA6 온오프로드 바이크 위치`
+- [[sources/방독면-마스크랑-수술용-마스크-얻는-장소_aeb664|방독면-마스크랑-수술용-마스크-얻는-장소_aeb664]] `aliases: 방독면 마스크랑 수술용 마스크 얻는 장소, GTA6 방독면 및 수술용 마스크 획득 장소`
+- [[sources/모든-전투-기술-및-사용법_d4b6be|모든-전투-기술-및-사용법_d4b6be]] `aliases: GTA 6 모든 전투 기술 및 사용법, Grand Theft Auto VI Combat Guide`
+- [[sources/공략-차량-드리프트-하는-방법_bbf176|공략-차량-드리프트-하는-방법_bbf176]] `aliases: 차량 드리프트 하는 방법, GTA6 차량 드리프트 공략`
+- [[sources/경찰-추격을-쉽게-따돌리는-간단한-방법_892e1c|경찰-추격을-쉽게-따돌리는-간단한-방법_892e1c]] `aliases: 경찰 추격을 쉽게 따돌리는 간단한 방법`
+- [[sources/workspaces-plus_0a7f0a|workspaces-plus_0a7f0a]] `aliases: Workspaces Plus, Workspaces Plus 플러그인`
+- [[sources/various-complements_c780cb|various-complements_c780cb]] `aliases: Various Complements`
+- [[sources/tag-wrangler_f540ea|tag-wrangler_f540ea]] `aliases: Tag Wrangler`
+- [[sources/style-setting_70c80c|style-setting_70c80c]] `aliases: Style Setting, 스타일 세팅`
+- [[sources/strange-new-worlds_fc9c02|strange-new-worlds_fc9c02]] `aliases: Strange New Worlds, Strange New Worlds Obsidian Plugin`
+- [[sources/spaced-repetition_4c944f|spaced-repetition_4c944f]] `aliases: Spaced Repetition, 간격 반복`
+- [[sources/smart-connections_5a7012|smart-connections_5a7012]] `aliases: Smart Connections`
+- [[sources/skill_303bf1|skill_303bf1]] `aliases: 불필요한 라인 제거 지침, clear-dummy-line`
+- [[sources/share-note_fba1f5|share-note_fba1f5]] `aliases: Share Note, Share Note 플러그인 문서`
+- [[sources/remotely-save-&-sync_96f3fa|remotely-save-&-sync_96f3fa]] `aliases: Remotely Save & Sync, 리모틀리 세이브 앤 싱크`
+- [[sources/quickadd_f80d86|quickadd_f80d86]] `aliases: QuickAdd 플러그인 가이드, QuickAdd`
+- [[sources/projects_3225ab|projects_3225ab]] `aliases: Projects, Projects 플러그인 문서`
+- [[sources/periodic-notes_ac0430|periodic-notes_ac0430]] `aliases: Periodic Notes, 주기적 노트 플러그인`
+- [[sources/outliner_c48b48|outliner_c48b48]] `aliases: Outliner, Outliner 플러그인`
+- [[sources/omnisearch_9fd3c5|omnisearch_9fd3c5]] `aliases: Omnisearch, 오미니서치`
+- [[sources/notebook-navigator_65bbe2|notebook-navigator_65bbe2]] `aliases: Notebook Navigator, 노트북 내비게이터`
+- [[sources/note-refactor_b9ebe9|note-refactor_b9ebe9]] `aliases: Note Refactor, 노트 리팩터`
+- [[sources/link_87f28b|link_87f28b]] `aliases: Link, WikiDocs 345830`
+- [[sources/index_0bb650|index_0bb650]] `aliases: index, 인덱스`
+- [[sources/gta6-팁-모음_2348c9|gta6-팁-모음_2348c9]] `aliases: GTA6 팁 모음, GTA6 팁 및 공략 모음`
+- [[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018|gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]] `aliases: GTA6 신규 업데이트 930.087.001 패치 노트 - 11월 30일, GTA6 Title Update 930.087.001 Patch Notes`
+- [[sources/gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개_19f5ba|gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개_19f5ba]] `aliases: GTA6 범죄 후 옷 갈아입기 숨겨진 기능, GTA6 수배 지우기 팁`
+- [[sources/example-expert_1924a3|example-expert_1924a3]] `aliases: example-expert, 지식 전문가 프롬프트`
+- [[sources/daily-template_d261f6|daily-template_d261f6]] `aliases: 데일리 템플릿, Daily Template Source`
+- [[sources/clear_dummy_line_c4c5dd|clear_dummy_line_c4c5dd]] `aliases: Instructions for the AI, clear_dummy_line 프롬프트 가이드`
+- [[sources/2인-잠입-할때-미세-팁_43b0ad|2인-잠입-할때-미세-팁_43b0ad]] `aliases: 2인 잠입 할때 미세 팁, GTA6 2인 잠입 팁`
+- [[sources/2026-12-08_옵시디언-llm-wiki-+-클로드로-나만의-ai-브레인-만들기-26년-9월-최신_1e72e5|2026-12-08_옵시디언-llm-wiki-+-클로드로-나만의-ai-브레인-만들기-26년-9월-최신_1e72e5]] `aliases: 2026-12-08_옵시디언 LLM Wiki + 클로드로 나만의 AI 브레인 만들기, 옵시디언 LLM Wiki 세컨 브레인 구축`
+- [[sources/2026-12-08_세차하고-가세요_293128|2026-12-08_세차하고-가세요_293128]] `aliases: 2026-12-08_세차하고 가세요, GTA6 세차 서비스 스크린샷`
+- [[sources/2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요_3a7f9a|2026-12-08_바이크-커스텀을-다르게하면-유니크-그냥쓰는거보다-더-좋게-나오는거같네요_3a7f9a]] `aliases: 2026-12-08_바이크 커스텀을 다르게하면 유니크 그냥쓰는거보다 더 좋게 나오는거같네요, GTA6 바이크 커스텀 성능 팁`
+- [[sources/2026-12-08_karpathy-llm-wiki_86aed1|2026-12-08_karpathy-llm-wiki_86aed1]] `aliases: 2026-12-08_Karpathy LLM Wiki, Karpathy LLM Wiki Source Note`
+- [[sources/2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2|2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2]] `aliases: Agent Session 2026-12-08, 2026-12-08 에이전트 세션`
+- [[sources/2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f|2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f]] `aliases: Agent Session 2026-12-08, 2026-12-08 에이전트 세션`
+- [[sources/2026-12-07_하면서-체득한-미세팁-노스포_328311|2026-12-07_하면서-체득한-미세팁-노스포_328311]] `aliases: 2026-12-07_하면서 체득한 미세팁 (노스포), GTA6 미세팁`
+- [[sources/2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb|2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb]] `aliases: 2026-12-07_팁!) 세상 하찮은 게임 내 팁 몇가지!, 세상 하찮은 게임 내 팁 몇가지`
+- [[sources/2026-12-07_업뎃후-1인칭-방법_b56122|2026-12-07_업뎃후-1인칭-방법_b56122]] `aliases: 2026-12-07_업뎃후 1인칭 방법, 업데이트 후 1인칭 고정 방법`
+- [[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be|2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]] `aliases: 2026-12-07_Obsidian 필수 플러그인 (36개), CMDS Obsidian Settings 필수 플러그인`
+- [[sources/2026-12-07_karpathy-llm-wiki_e9d009|2026-12-07_karpathy-llm-wiki_e9d009]] `aliases: 2026-12-07_Karpathy LLM Wiki, Karpathy LLM Wiki 소스 문서`
 - [[sources/2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13|2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13]] `aliases: 2026-12-07_GTA6 신규 업데이트 930.087.001 패치 노트 - 11월 30일, GTA6 Title Update 930.087.001 Patch Notes`
+- [[sources/2026-12-07_git-간단하게-정리한-git-사용법_69103e|2026-12-07_git-간단하게-정리한-git-사용법_69103e]] `aliases: 2026-12-07_Git 간단하게 정리한 Git 사용법, Git 사용법 정리`
+- [[sources/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0|2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0]] `aliases: Agent Session 2026-12-07, Obsidian 필수 플러그인 줄바꿈 정리 세션`
