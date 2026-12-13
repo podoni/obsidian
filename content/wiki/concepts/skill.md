@@ -5,7 +5,7 @@ updated: 2026-12-08
 sources:
   - "[[sources/skill_303bf1]]"
 tags:
-  - "field"
+  - field
 generation_complete: true
 ---
 

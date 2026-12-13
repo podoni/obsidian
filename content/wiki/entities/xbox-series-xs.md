@@ -5,11 +5,11 @@ updated: 2026-12-07
 sources:
   - "[[sources/2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Xbox Series X"
-  - "Xbox Series S"
-  - "XSX/S"
+  - Xbox Series X
+  - Xbox Series S
+  - XSX/S
 generation_complete: true
 ---
 

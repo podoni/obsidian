@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/clear_dummy_line_c4c5dd]]"
 tags:
-  - "other"
+  - other
 aliases:
-  - "gemini-scribe/selection-prompt"
-  - "selection-prompt"
+  - gemini-scribe/selection-prompt
+  - selection-prompt
 generation_complete: true
 ---
 

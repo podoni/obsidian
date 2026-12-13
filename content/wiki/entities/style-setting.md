@@ -5,11 +5,11 @@ updated: 2026-12-09
 sources:
   - "[[sources/style-setting_70c80c]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Style Settings"
-  - "스타일 세팅"
-  - "Style Setting 플러그인"
+  - Style Settings
+  - 스타일 세팅
+  - Style Setting 플러그인
 generation_complete: true
 ---
 

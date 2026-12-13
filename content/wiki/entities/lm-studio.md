@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08_karpathy-llm-wiki_86aed1]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "LMStudio"
-  - "엘엠 스튜디오"
+  - LMStudio
+  - 엘엠 스튜디오
 generation_complete: true
 ---
 

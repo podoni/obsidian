@@ -7,11 +7,11 @@ sources:
   - "[[sources/2026-12-08_karpathy-llm-wiki_86aed1]]"
   - "[[sources/2026-12-07_karpathy-llm-wiki_e9d009]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "PPR"
-  - "Monte Carlo PPR"
-  - "Personalized PageRank"
+  - PPR
+  - Monte Carlo PPR
+  - Personalized PageRank
 ---
 
 # Personalized PageRank

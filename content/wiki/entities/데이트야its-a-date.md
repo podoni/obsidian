@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "It's a Date"
-  - "데이트야"
+  - It's a Date
+  - 데이트야
 generation_complete: true
 ---
 

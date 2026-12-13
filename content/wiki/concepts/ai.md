@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/smart-composer_2ca249]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "인공지능"
-  - "Artificial Intelligence"
+  - 인공지능
+  - Artificial Intelligence
 generation_complete: true
 ---
 

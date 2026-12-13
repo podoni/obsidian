@@ -1,10 +1,12 @@
 ---
-title: {{VALUE:노트제목}}
+title:
+  {{VALUE:노트제목}}
 aliases:
 tags:
 type:
 status: inbox
-created: {{date}}
+created:
+  {{date}}
 source:
 related:
 publish:

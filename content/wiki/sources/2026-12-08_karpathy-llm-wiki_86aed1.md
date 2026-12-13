@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "2026-12-08_Karpathy LLM Wiki"
-  - "Karpathy LLM Wiki Source Note"
+  - 2026-12-08_Karpathy LLM Wiki
+  - Karpathy LLM Wiki Source Note
 contentHash: a9b9-122d64bb
 linkHash: a3e2-9f8946d5
 source_file: "[[000.InBox/001.Obsidian/2026-12-08_Karpathy LLM Wiki.md]]"

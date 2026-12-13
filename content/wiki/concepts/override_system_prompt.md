@@ -5,9 +5,9 @@ updated: 2026-12-08
 sources:
   - "[[sources/clear_dummy_line_c4c5dd]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "시스템 프롬프트 오버라이드"
+  - 시스템 프롬프트 오버라이드
 generation_complete: true
 ---
 

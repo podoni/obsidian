@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08_karpathy-llm-wiki_86aed1]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "Codex OAuth"
-  - "OpenAI Codex OAuth"
+  - Codex OAuth
+  - OpenAI Codex OAuth
 generation_complete: true
 ---
 
@@ -16,13 +16,13 @@ generation_complete: true
 
 ## 정의
 
-Codex OAuth는 OpenAI의 Codex 인증 및 허용 정책을 기반으로 작동하는 실험적인 인증 제공자 방식입니다. 데스크톱 루프백 또는 모바일 장치 코드를 통해 사용자가 인증을 거치면, 자격 증명이 오직 [[Obsidian]]의 SecretStorage에 안전하게 저장됩니다.
+Codex OAuth는 OpenAI의 Codex 인증 및 허용 정책을 기반으로 작동하는 실험적인 인증 제공자 방식입니다. 데스크톱 루프백 또는 모바일 장치 코드를 통해 사용자가 인증을 거치면, 자격 증명이 오직 [[obsidian]]의 SecretStorage에 안전하게 저장됩니다.
 
 ## 주요 특징
 
 - OpenAI의 Codex 인증 및 허용 정책 기반 운영
 - 데스크톱 루프백 또는 모바일 장치 코드를 활용한 사용자 인증 프로세스
-- 인증된 자격 증명을 [[Obsidian]]의 SecretStorage에 안전하게 보관
+- 인증된 자격 증명을 [[obsidian]]의 SecretStorage에 안전하게 보관
 
 ## 응용
 

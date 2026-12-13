@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "GTA 6 모든 전투 기술 및 사용법"
-  - "Grand Theft Auto VI Combat Guide"
+  - GTA 6 모든 전투 기술 및 사용법
+  - Grand Theft Auto VI Combat Guide
 contentHash: 1e99-1e005086
 linkHash: 185d-639379ba
 source_file: "[[000.InBox/Clippings/GTA6/모든 전투 기술 및 사용법.md]]"

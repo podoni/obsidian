@@ -9,11 +9,11 @@ sources:
   - "[[sources/2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb]]"
   - "[[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]]"
 tags:
-  - "product"
-  - "term"
+  - product
+  - term
 aliases:
-  - "좀비크릭스"
-  - "좀빅스"
+  - 좀비크릭스
+  - 좀빅스
 ---
 
 # Zombix

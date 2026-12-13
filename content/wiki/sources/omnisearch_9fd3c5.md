@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Omnisearch"
-  - "오미니서치"
+  - Omnisearch
+  - 오미니서치
 contentHash: 1f-4e5596e9
 linkHash: 1f-4e5596e9
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Omnisearch.md]]"

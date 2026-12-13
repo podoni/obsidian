@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Templater"
-  - "템플릿 플러그인"
+  - Templater
+  - 템플릿 플러그인
 contentHash: 21-7545f465
 linkHash: 21-7545f465
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Templater.md]]"

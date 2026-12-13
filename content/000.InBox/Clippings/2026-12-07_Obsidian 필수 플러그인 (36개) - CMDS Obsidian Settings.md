@@ -1,14 +1,14 @@
 ---
-title: "Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings"
-source: "https://slashpage.com/cmds-class/obsidian-plugins"
+title: Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings
+source: https://slashpage.com/cmds-class/obsidian-plugins
 author:
   - "[[커맨드스페이스]]"
 published: 2025-01-07
 created: 2026-12-07
-description: "옵시디언 고수가 알려주는 필수 플러그인 모음✨ 옵시디언을 200% 활용하는 작업환경 플러그인 공유"
+description: 옵시디언 고수가 알려주는 필수 플러그인 모음✨ 옵시디언을 200% 활용하는 작업환경 플러그인 공유
 tags:
-  - "clippings"
-  - "GTA6"
+  - clippings
+  - GTA6
 ---
 ## 옵시디언 고수가 알려주는 필수 플러그인 모음✨
 

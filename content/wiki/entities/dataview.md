@@ -8,12 +8,12 @@ sources:
   - "[[sources/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0]]"
   - "[[sources/지식-관리-방법론_e92cc0]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "옵시디언 데이터뷰"
-  - "Obsidian Dataview"
-  - "데이터뷰 플러그인"
-  - "Dataview 플러그인"
+  - 옵시디언 데이터뷰
+  - Obsidian Dataview
+  - 데이터뷰 플러그인
+  - Dataview 플러그인
 ---
 
 # Dataview

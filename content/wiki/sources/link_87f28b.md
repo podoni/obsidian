@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Link"
-  - "WikiDocs 345830"
+  - Link
+  - WikiDocs 345830
 contentHash: 1b-70f82180
 linkHash: 1b-70f82180
 source_file: "[[000.InBox/099.Raw/Link.md]]"

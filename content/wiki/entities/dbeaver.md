@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/dbeaver-설정_8669b4]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "최신 DBeaver"
-  - "디비버"
+  - 최신 DBeaver
+  - 디비버
 generation_complete: true
 ---
 

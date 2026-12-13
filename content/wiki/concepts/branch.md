@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/2026-12-07_git-간단하게-정리한-git-사용법_69103e]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "브랜치"
-  - "Git Branch"
+  - 브랜치
+  - Git Branch
 generation_complete: true
 ---
 

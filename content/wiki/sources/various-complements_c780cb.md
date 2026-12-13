@@ -3,9 +3,9 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Various Complements"
+  - Various Complements
 contentHash: 24-1962be15
 linkHash: 24-1962be15
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Various Complements.md]]"

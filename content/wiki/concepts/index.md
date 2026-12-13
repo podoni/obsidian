@@ -5,9 +5,9 @@ updated: 2026-12-08
 sources:
   - "[[sources/index_0bb650]]"
 tags:
-  - "field"
+  - field
 aliases:
-  - "인덱스 홈"
+  - 인덱스 홈
 generation_complete: true
 ---
 

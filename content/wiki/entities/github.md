@@ -5,9 +5,9 @@ updated: 2026-12-09
 sources:
   - "[[sources/2026-12-07_git-간단하게-정리한-git-사용법_69103e]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "깃헙"
+  - 깃헙
 generation_complete: true
 ---
 

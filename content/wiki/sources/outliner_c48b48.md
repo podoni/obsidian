@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Outliner"
-  - "Outliner 플러그인"
+  - Outliner
+  - Outliner 플러그인
 contentHash: 1d-f6fd4471
 linkHash: 1d-f6fd4471
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Outliner.md]]"

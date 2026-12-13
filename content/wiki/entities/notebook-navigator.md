@@ -8,11 +8,11 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/notebook-navigator_65bbe2]]"
 tags:
-  - "term"
-  - "product"
+  - term
+  - product
 aliases:
-  - "Notebook Navigator"
-  - "노트북 네비게이터"
+  - Notebook Navigator
+  - 노트북 네비게이터
 ---
 
 # Notebook Navigator

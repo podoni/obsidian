@@ -5,11 +5,11 @@ updated: 2026-12-09
 sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "Graph View"
-  - "그래프 뷰"
-  - "그래프 보기"
+  - Graph View
+  - 그래프 뷰
+  - 그래프 보기
 generation_complete: true
 ---
 

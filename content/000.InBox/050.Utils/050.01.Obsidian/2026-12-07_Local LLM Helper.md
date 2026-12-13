@@ -1,13 +1,13 @@
 ---
-title: "Local LLM Helper"
-source: "https://community.obsidian.md/plugins/local-llm-helper"
+title: Local LLM Helper
+source: https://community.obsidian.md/plugins/local-llm-helper
 author:
 published:
 created: 2026-12-07
-description: "Use a local LLM server to augment your notes"
+description: Use a local LLM server to augment your notes
 tags:
-  - "clippings"
-  - "GTA6"
+  - clippings
+  - GTA6
 ---
 ## 로컬 LLM 도우미
 

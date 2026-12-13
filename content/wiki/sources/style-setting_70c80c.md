@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Style Setting"
-  - "스타일 세팅"
+  - Style Setting
+  - 스타일 세팅
 contentHash: 23-be580114
 linkHash: 23-be580114
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Style Setting.md]]"

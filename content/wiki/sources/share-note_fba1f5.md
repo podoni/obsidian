@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Share Note"
-  - "Share Note 플러그인 문서"
+  - Share Note
+  - Share Note 플러그인 문서
 contentHash: 1e-de21014b
 linkHash: 1e-de21014b
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Share Note.md]]"

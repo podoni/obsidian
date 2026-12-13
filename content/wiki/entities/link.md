@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/link_87f28b]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "외부 링크"
-  - "Wikidocs Link"
+  - 외부 링크
+  - Wikidocs Link
 generation_complete: true
 ---
 

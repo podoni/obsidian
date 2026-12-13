@@ -5,11 +5,11 @@ updated: 2026-12-09
 sources:
   - "[[sources/dbeaver-설정_8669b4]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "PermGen space"
-  - "PermSize"
-  - "Permanent Generation"
+  - PermGen space
+  - PermSize
+  - Permanent Generation
 generation_complete: true
 ---
 

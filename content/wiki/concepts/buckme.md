@@ -5,9 +5,9 @@ updated: 2026-12-09
 sources:
   - "[[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "BuckMe 계좌"
+  - BuckMe 계좌
 generation_complete: true
 ---
 

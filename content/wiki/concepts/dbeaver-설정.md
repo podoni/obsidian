@@ -5,11 +5,11 @@ updated: 2026-12-09
 sources:
   - "[[sources/dbeaver-설정_8669b4]]"
 tags:
-  - "field"
+  - field
 aliases:
-  - "DBeaver Configuration"
-  - "DBeaver 설정"
-  - "DBeaver Tuning"
+  - DBeaver Configuration
+  - DBeaver 설정
+  - DBeaver Tuning
 generation_complete: true
 ---
 

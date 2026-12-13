@@ -6,11 +6,11 @@ generation_complete: true
 sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "Obsidian 필수 플러그인 36개"
-  - "CMDS Obsidian Settings"
-  - "Obsidian 필수 플러그인"
+  - Obsidian 필수 플러그인 36개
+  - CMDS Obsidian Settings
+  - Obsidian 필수 플러그인
 ---
 
 # 2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings

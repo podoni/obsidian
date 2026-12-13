@@ -5,10 +5,10 @@ updated: 2026-12-07
 sources:
   - "[[sources/2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "Pay n Spray"
-  - "페이 앤 스프레이"
+  - Pay n Spray
+  - 페이 앤 스프레이
 generation_complete: true
 ---
 

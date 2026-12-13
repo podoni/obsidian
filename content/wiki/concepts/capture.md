@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/quickadd_f80d86]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "Capture 타입"
-  - "QuickAdd Capture"
+  - Capture 타입
+  - QuickAdd Capture
 generation_complete: true
 ---
 

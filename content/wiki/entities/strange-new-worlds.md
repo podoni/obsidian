@@ -9,10 +9,10 @@ sources:
   - "[[sources/notebook-navigator_65bbe2]]"
   - "[[sources/smart-composer_2ca249]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Strange New Worlds"
-  - "plugin"
+  - Strange New Worlds
+  - plugin
 ---
 
 # Strange New Worlds

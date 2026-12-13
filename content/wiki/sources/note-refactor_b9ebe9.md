@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Note Refactor"
-  - "노트 리팩터"
+  - Note Refactor
+  - 노트 리팩터
 contentHash: 20-fa53706b
 linkHash: 20-fa53706b
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Note Refactor.md]]"

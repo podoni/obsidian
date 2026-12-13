@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Smart Composer"
-  - "스마트 컴포저"
+  - Smart Composer
+  - 스마트 컴포저
 contentHash: 24-777fa9d5
 linkHash: 24-777fa9d5
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Smart Composer.md]]"

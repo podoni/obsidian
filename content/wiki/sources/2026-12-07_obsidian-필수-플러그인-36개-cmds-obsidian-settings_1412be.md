@@ -3,11 +3,11 @@ type: source
 created: 2026-12-07
 updated: 2026-12-09
 tags:
-  - "clippings"
-  - "notes"
+  - clippings
+  - notes
 aliases:
-  - "2026-12-07_Obsidian 필수 플러그인 (36개)"
-  - "CMDS Obsidian Settings 필수 플러그인"
+  - 2026-12-07_Obsidian 필수 플러그인 (36개)
+  - CMDS Obsidian Settings 필수 플러그인
 contentHash: 848-176f162f
 linkHash: 768-3432952f
 source_file: "[[000.InBox/Clippings/2026-12-07_Obsidian 필수 플러그인 (36개) - CMDS Obsidian Settings.md]]"

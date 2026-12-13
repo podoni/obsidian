@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Paste URL into Selection"
-  - "Paste URL into Selection 소스 노트"
+  - Paste URL into Selection
+  - Paste URL into Selection 소스 노트
 contentHash: 2b-3404b1a7
 linkHash: 2b-3404b1a7
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Paste URL into Selection.md]]"

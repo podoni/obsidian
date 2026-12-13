@@ -7,11 +7,11 @@ sources:
   - "[[sources/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0]]"
   - "[[sources/various-complements_c780cb]]"
 tags:
-  - "product"
-  - "term"
+  - product
+  - term
 aliases:
-  - "자주 쓰는 용어 자동 완성"
-  - "자동 완성"
+  - 자주 쓰는 용어 자동 완성
+  - 자동 완성
 ---
 
 # Various Complements

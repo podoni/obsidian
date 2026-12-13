@@ -7,10 +7,10 @@ sources:
   - "[[sources/2026-12-07_gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_c46b13]]"
   - "[[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]]"
 tags:
-  - "organization"
+  - organization
 aliases:
-  - "버크미"
-  - "BuckMe 금융 시스템"
+  - 버크미
+  - BuckMe 금융 시스템
 ---
 
 # BuckMe

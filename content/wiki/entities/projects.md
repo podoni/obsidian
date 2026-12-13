@@ -7,10 +7,10 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/projects_3225ab]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Bases"
-  - "Obsidian Projects"
+  - Bases
+  - Obsidian Projects
 ---
 
 # Projects

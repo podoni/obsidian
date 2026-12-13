@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/quickadd_f80d86]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "Multi 타입"
-  - "Multi Type"
+  - Multi 타입
+  - Multi Type
 generation_complete: true
 ---
 

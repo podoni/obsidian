@@ -1,7 +1,6 @@
 ---
 title: GTA6 팁 모음
 tags:
-  - obsidian
   - gta6
 publish: true
 created: 2026-12-07

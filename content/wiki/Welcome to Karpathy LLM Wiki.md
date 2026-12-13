@@ -3,7 +3,7 @@ title: Wiki Founding Note
 type: welcome
 created: 2026-12-07
 llm_config_status: failed
-llm_config_error: "LLM client not configured. Open Settings → LLM Provider."
+llm_config_error: LLM client not configured. Open Settings → LLM Provider.
 ---
 
 # Welcome to your LLM-Wiki

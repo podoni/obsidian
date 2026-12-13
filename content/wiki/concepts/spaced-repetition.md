@@ -8,11 +8,11 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/spaced-repetition_4c944f]]"
 tags:
-  - "method"
-  - "product"
+  - method
+  - product
 aliases:
-  - "Spaced Repetition"
-  - "간격 반복"
+  - Spaced Repetition
+  - 간격 반복
 ---
 
 # Spaced Repetition

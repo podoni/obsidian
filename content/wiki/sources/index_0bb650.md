@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "index"
-  - "인덱스"
+  - index
+  - 인덱스
 contentHash: e-76d905c5
 linkHash: 9-5226a0de
 source_file: "[[index.md]]"

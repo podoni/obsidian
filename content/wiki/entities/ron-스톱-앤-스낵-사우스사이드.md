@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/온오프로드-최강-바이크_7bb9bc]]"
 tags:
-  - "place"
+  - place
 aliases:
-  - "RON 스톱 앤 스낵 사우스사이드창고"
-  - "RON Stop and Snack Southside"
+  - RON 스톱 앤 스낵 사우스사이드창고
+  - RON Stop and Snack Southside
 generation_complete: true
 ---
 

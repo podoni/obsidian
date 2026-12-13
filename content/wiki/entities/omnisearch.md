@@ -6,9 +6,9 @@ generation_complete: true
 sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "옴니서치"
+  - 옴니서치
 ---
 
 # Omnisearch

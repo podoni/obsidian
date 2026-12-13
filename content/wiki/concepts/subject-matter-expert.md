@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/example-expert_1924a3]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "SME"
-  - "분야 전문가"
+  - SME
+  - 분야 전문가
 generation_complete: true
 ---
 

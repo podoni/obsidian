@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/지식-관리-방법론_e92cc0]]"
 tags:
-  - "other"
+  - other
 aliases:
-  - "PARA 방식"
-  - "Projects Areas Resources Archive"
+  - PARA 방식
+  - Projects Areas Resources Archive
 generation_complete: true
 ---
 

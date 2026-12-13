@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/example-expert_1924a3]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "Example Expert"
-  - "지식 전문가 페르소나"
+  - Example Expert
+  - 지식 전문가 페르소나
 generation_complete: true
 ---
 

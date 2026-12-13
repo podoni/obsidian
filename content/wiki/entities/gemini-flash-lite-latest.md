@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "gemini-flash-lite"
-  - "Gemini Flash Lite Latest"
+  - gemini-flash-lite
+  - Gemini Flash Lite Latest
 generation_complete: true
 ---
 

@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/지식-관리-방법론_e92cc0]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "Map of Content"
-  - "주제별 목차 노트"
+  - Map of Content
+  - 주제별 목차 노트
 generation_complete: true
 ---
 

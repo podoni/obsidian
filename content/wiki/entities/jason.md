@@ -7,9 +7,9 @@ sources:
   - "[[sources/모든-전투-기술-및-사용법_d4b6be]]"
   - "[[sources/2026-12-07_팁-세상-하찮은-게임-내-팁-몇가지_a479bb]]"
 tags:
-  - "person"
+  - person
 aliases:
-  - "제이슨"
+  - 제이슨
 ---
 
 # Jason

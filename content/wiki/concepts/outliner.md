@@ -9,12 +9,12 @@ sources:
   - "[[sources/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0]]"
   - "[[sources/outliner_c48b48]]"
 tags:
-  - "product"
-  - "method"
-  - "term"
+  - product
+  - method
+  - term
 aliases:
-  - "Outliner 플러그인"
-  - "Obsidian Outliner"
+  - Outliner 플러그인
+  - Obsidian Outliner
 ---
 
 # Outliner

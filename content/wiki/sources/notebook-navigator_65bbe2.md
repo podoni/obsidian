@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Notebook Navigator"
-  - "노트북 내비게이터"
+  - Notebook Navigator
+  - 노트북 내비게이터
 contentHash: 22-6f03c0ee
 linkHash: 22-6f03c0ee
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Notebook Navigator.md]]"

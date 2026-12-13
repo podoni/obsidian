@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/translate_279e54]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Obsidian Translate"
-  - "번역기"
+  - Obsidian Translate
+  - 번역기
 generation_complete: true
 ---
 

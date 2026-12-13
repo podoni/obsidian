@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "QuickAdd 플러그인 가이드"
-  - "QuickAdd"
+  - QuickAdd 플러그인 가이드
+  - QuickAdd
 contentHash: 2aea-aa0a3eab
 linkHash: 2aaa-064cb65d
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/QuickAdd.md]]"

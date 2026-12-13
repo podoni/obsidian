@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "불필요한 라인 제거 지침"
-  - "clear-dummy-line"
+  - 불필요한 라인 제거 지침
+  - clear-dummy-line
 contentHash: 9d-2799094f
 linkHash: 9d-2799094f
 source_file: "[[gemini-scribe/Skills/clear-dummy-line/SKILL.md]]"

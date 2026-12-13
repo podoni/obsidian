@@ -5,11 +5,11 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "Front Matter"
-  - "프런트매터"
-  - "메타데이터 영역"
+  - Front Matter
+  - 프런트매터
+  - 메타데이터 영역
 generation_complete: true
 ---
 

@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Strange New Worlds"
-  - "Strange New Worlds Obsidian Plugin"
+  - Strange New Worlds
+  - Strange New Worlds Obsidian Plugin
 contentHash: 25-2ebf85ac
 linkHash: 25-2ebf85ac
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Strange New Worlds.md]]"

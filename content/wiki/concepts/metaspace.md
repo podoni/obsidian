@@ -5,9 +5,9 @@ updated: 2026-12-09
 sources:
   - "[[sources/dbeaver-설정_8669b4]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "메타스페이스"
+  - 메타스페이스
 generation_complete: true
 ---
 

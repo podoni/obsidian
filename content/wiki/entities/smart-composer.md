@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/smart-composer_2ca249]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Smart Composer"
-  - "스마트 컴포저"
+  - Smart Composer
+  - 스마트 컴포저
 generation_complete: true
 ---
 

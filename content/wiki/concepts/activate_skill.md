@@ -5,9 +5,9 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "스킬 활성화"
+  - 스킬 활성화
 generation_complete: true
 ---
 

@@ -8,10 +8,10 @@ sources:
   - "[[sources/2026-12-08_옵시디언-llm-wiki-+-클로드로-나만의-ai-브레인-만들기-26년-9월-최신_1e72e5]]"
   - "[[sources/2026-12-07_local-llm-helper_8a5d10]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "검색 증강 생성"
-  - "Retrieval-Augmented Generation"
+  - 검색 증강 생성
+  - Retrieval-Augmented Generation
 ---
 
 # RAG

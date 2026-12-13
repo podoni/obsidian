@@ -5,9 +5,9 @@ updated: 2026-12-09
 sources:
   - "[[sources/note-refactor_b9ebe9]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Note Refactor"
+  - Note Refactor
 generation_complete: true
 ---
 

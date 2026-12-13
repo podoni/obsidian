@@ -6,12 +6,12 @@ generation_complete: true
 sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "익스칼리드로우"
-  - "Obsidian Excalidraw"
-  - "옵시디언 엑스칼리드"
-  - "엑스칼리드로우 플러그인"
+  - 익스칼리드로우
+  - Obsidian Excalidraw
+  - 옵시디언 엑스칼리드
+  - 엑스칼리드로우 플러그인
 ---
 
 # Excalidraw

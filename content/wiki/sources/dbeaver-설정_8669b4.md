@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Dbeaver 설정 가이드"
-  - "DBeaver JVM 메모리 설정"
+  - Dbeaver 설정 가이드
+  - DBeaver JVM 메모리 설정
 contentHash: b68-0add7063
 linkHash: b68-0add7063
 source_file: "[[000.InBox/050.Utils/050.02.Dbeaver/Dbeaver 설정.md]]"

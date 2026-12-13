@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "Instructions for the AI"
-  - "clear_dummy_line 프롬프트 가이드"
+  - Instructions for the AI
+  - clear_dummy_line 프롬프트 가이드
 contentHash: 297-f0184a45
 linkHash: 297-f0184a45
 source_file: "[[gemini-scribe/Prompts/clear_dummy_line.md]]"

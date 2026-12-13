@@ -9,9 +9,9 @@ sources:
   - "[[sources/방독면-마스크랑-수술용-마스크-얻는-장소_aeb664]]"
   - "[[sources/gta6-알면-괜찮을-것-같은-정보-9가지_4cd303]]"
 tags:
-  - "person"
+  - person
 aliases:
-  - "루시아"
+  - 루시아
 ---
 
 # Lucia

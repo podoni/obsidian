@@ -6,12 +6,12 @@ generation_complete: true
 sources:
   - "[[sources/2026-12-07_local-llm-helper_8a5d10]]"
 tags:
-  - "product"
-  - "event"
+  - product
+  - event
 aliases:
-  - "로컬 LLM 도우미"
-  - "로컬 LLM 헬퍼"
-  - "Local LLM Helper"
+  - 로컬 LLM 도우미
+  - 로컬 LLM 헬퍼
+  - Local LLM Helper
 ---
 
 # Local LLM Helper

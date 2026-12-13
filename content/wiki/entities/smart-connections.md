@@ -7,11 +7,11 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/smart-connections_5a7012]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Smart Connections plugin"
-  - "옵시디언 스마트 커넥션"
-  - "Smart Connections Obsidian"
+  - Smart Connections plugin
+  - 옵시디언 스마트 커넥션
+  - Smart Connections Obsidian
 ---
 
 # Smart Connections

@@ -5,9 +5,9 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08_karpathy-llm-wiki_86aed1]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "위키링크"
+  - 위키링크
 generation_complete: true
 ---
 

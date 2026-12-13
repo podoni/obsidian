@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/quickadd_f80d86]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "QuickAdd 플러그인"
-  - "QuickAdd Obsidian Plugin"
+  - QuickAdd 플러그인
+  - QuickAdd Obsidian Plugin
 generation_complete: true
 ---
 

@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Workspaces Plus"
-  - "Workspaces Plus 플러그인"
+  - Workspaces Plus
+  - Workspaces Plus 플러그인
 contentHash: 26-bfa3e009
 linkHash: 26-bfa3e009
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Workspaces Plus.md]]"

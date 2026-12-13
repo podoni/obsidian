@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Gemini Scribe"
-  - "제미나이 스크라이브"
+  - Gemini Scribe
+  - 제미나이 스크라이브
 generation_complete: true
 ---
 

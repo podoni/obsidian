@@ -5,10 +5,10 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2]]"
 tags:
-  - "organization"
+  - organization
 aliases:
-  - "AWS"
-  - "Amazon Web Services"
+  - AWS
+  - Amazon Web Services
 generation_complete: true
 ---
 

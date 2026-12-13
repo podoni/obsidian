@@ -3,9 +3,9 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Tag Wrangler"
+  - Tag Wrangler
 contentHash: 1f-fa3af101
 linkHash: 1f-fa3af101
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Tag Wrangler.md]]"

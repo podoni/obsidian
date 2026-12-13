@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "2026-12-07_Local LLM Helper"
-  - "Local LLM Helper 소스 노트"
+  - 2026-12-07_Local LLM Helper
+  - Local LLM Helper 소스 노트
 contentHash: 267e-dc7b8afa
 linkHash: 266f-69982581
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/2026-12-07_Local LLM Helper.md]]"

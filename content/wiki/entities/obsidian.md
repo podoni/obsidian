@@ -13,10 +13,10 @@ sources:
   - "[[sources/옵시디언-강좌-사이트_5e31da]]"
   - "[[sources/smart-composer_2ca249]]"
 tags:
-  - "product"
-  - "term"
+  - product
+  - term
 aliases:
-  - "옵시디언"
+  - 옵시디언
 ---
 
 # Obsidian

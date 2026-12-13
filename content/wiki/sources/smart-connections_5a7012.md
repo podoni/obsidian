@@ -3,9 +3,9 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Smart Connections"
+  - Smart Connections
 contentHash: 2c-e73d6ceb
 linkHash: 2c-e73d6ceb
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Smart Connections.md]]"

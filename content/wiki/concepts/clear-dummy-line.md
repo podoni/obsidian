@@ -9,13 +9,13 @@ sources:
   - "[[sources/clear_dummy_line_c4c5dd]]"
   - "[[sources/2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f]]"
 tags:
-  - "product"
-  - "term"
-  - "method"
+  - product
+  - term
+  - method
 aliases:
-  - "불필요한 라인 제거 지침"
-  - "clear-dummy-line 스킬"
-  - "clear_dummy_line"
+  - 불필요한 라인 제거 지침
+  - clear-dummy-line 스킬
+  - clear_dummy_line
 ---
 
 # clear-dummy-line

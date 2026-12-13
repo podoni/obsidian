@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Translate"
-  - "옵시디언 번역기 플러그인"
+  - Translate
+  - 옵시디언 번역기 플러그인
 contentHash: 1a-f4916603
 linkHash: 1a-f4916603
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Translate.md]]"

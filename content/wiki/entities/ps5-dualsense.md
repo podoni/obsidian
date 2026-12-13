@@ -5,11 +5,11 @@ updated: 2026-12-08
 sources:
   - "[[sources/모든-전투-기술-및-사용법_d4b6be]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "PS5 DualSense버튼 조합"
-  - "DualSense"
-  - "듀얼센스"
+  - PS5 DualSense버튼 조합
+  - DualSense
+  - 듀얼센스
 generation_complete: true
 ---
 

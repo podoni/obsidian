@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/quickadd_f80d86]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "Macro 타입"
-  - "QuickAdd Macro"
+  - Macro 타입
+  - QuickAdd Macro
 generation_complete: true
 ---
 

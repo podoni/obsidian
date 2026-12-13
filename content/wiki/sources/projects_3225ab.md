@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Projects"
-  - "Projects 플러그인 문서"
+  - Projects
+  - Projects 플러그인 문서
 contentHash: 3c-d6d6ad79
 linkHash: 3c-d6d6ad79
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Projects.md]]"

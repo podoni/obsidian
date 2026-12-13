@@ -7,11 +7,11 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/obsidian-web-clipper_d50c9b]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Obsidian Web Clipper"
-  - "옵시디언 웹 클리퍼"
-  - "Web Clipper"
+  - Obsidian Web Clipper
+  - 옵시디언 웹 클리퍼
+  - Web Clipper
 ---
 
 # Obsidian Web Clipper

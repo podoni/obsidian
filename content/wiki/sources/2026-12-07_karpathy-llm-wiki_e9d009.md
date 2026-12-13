@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "2026-12-07_Karpathy LLM Wiki"
-  - "Karpathy LLM Wiki 소스 문서"
+  - 2026-12-07_Karpathy LLM Wiki
+  - Karpathy LLM Wiki 소스 문서
 contentHash: 9579-0d7e9c4b
 linkHash: 94f3-18494421
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/2026-12-07_Karpathy LLM Wiki.md]]"

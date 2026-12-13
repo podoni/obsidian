@@ -1,13 +1,13 @@
 ---
-title: "Karpathy LLM Wiki"
-source: "https://community.obsidian.md/plugins/karpathywiki"
+title: Karpathy LLM Wiki
+source: https://community.obsidian.md/plugins/karpathywiki
 author:
 published:
 created: 2026-12-07
-description: "Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy."
+description: Karpathy's LLM Wiki implementation plugin for Obsidian - turns notes and PDFs into a linked, LLM-powered knowledge base with entity pages, concept pages, graph-powered Q&A, and local-first privacy.
 tags:
-  - "clippings"
-  - "GTA6"
+  - clippings
+  - GTA6
 ---
 ## 카르파티 LLM 위키
 

@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "example-expert"
-  - "지식 전문가 프롬프트"
+  - example-expert
+  - 지식 전문가 프롬프트
 contentHash: 182-9317735e
 linkHash: 182-9317735e
 source_file: "[[gemini-scribe/Prompts/example-expert.md]]"

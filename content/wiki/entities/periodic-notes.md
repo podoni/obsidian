@@ -8,11 +8,11 @@ sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
   - "[[sources/periodic-notes_ac0430]]"
 tags:
-  - "method"
-  - "product"
+  - method
+  - product
 aliases:
-  - "Periodic Notes"
-  - "주기적 노트"
+  - Periodic Notes
+  - 주기적 노트
 ---
 
 # Periodic Notes

@@ -7,10 +7,10 @@ sources:
   - "[[sources/2026-12-08_karpathy-llm-wiki_86aed1]]"
   - "[[sources/2026-12-07_local-llm-helper_8a5d10]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Ollama LLM"
-  - "Ollama Local"
+  - Ollama LLM
+  - Ollama Local
 ---
 
 # Ollama

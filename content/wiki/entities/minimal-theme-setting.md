@@ -5,10 +5,10 @@ updated: 2026-12-07
 sources:
   - "[[sources/2026-12-07_obsidian-필수-플러그인-36개-cmds-obsidian-settings_1412be]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Minimal Theme Settings"
-  - "미니멀 테마 세팅"
+  - Minimal Theme Settings
+  - 미니멀 테마 세팅
 generation_complete: true
 ---
 

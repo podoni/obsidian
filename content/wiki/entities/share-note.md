@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/share-note_fba1f5]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Share Note"
-  - "ShareNote"
+  - Share Note
+  - ShareNote
 generation_complete: true
 ---
 

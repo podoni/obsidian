@@ -3,10 +3,10 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "clippings"
+  - clippings
 aliases:
-  - "온오프로드 최강 바이크"
-  - "GTA6 온오프로드 바이크 위치"
+  - 온오프로드 최강 바이크
+  - GTA6 온오프로드 바이크 위치
 contentHash: 214-9f8728f6
 linkHash: d3-fa04bd84
 source_file: "[[000.InBox/Clippings/GTA6/온오프로드 최강 바이크.md]]"

@@ -3,10 +3,10 @@ type: source
 created: 2026-12-08
 updated: 2026-12-08
 tags:
-  - "other"
+  - other
 aliases:
-  - "데일리 템플릿"
-  - "Daily Template Source"
+  - 데일리 템플릿
+  - Daily Template Source
 contentHash: 1d-53672412
 linkHash: 1d-53672412
 source_file: "[[900.Settings/901.Templates/Daily Template.md]]"

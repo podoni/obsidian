@@ -5,11 +5,11 @@ updated: 2026-12-08
 sources:
   - "[[sources/daily-template_d261f6]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "데일리 템플릿"
-  - "일일 기록 템플릿"
-  - "Daily Template"
+  - 데일리 템플릿
+  - 일일 기록 템플릿
+  - Daily Template
 generation_complete: true
 ---
 

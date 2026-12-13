@@ -17,12 +17,12 @@ sources:
   - "[[sources/gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개_19f5ba]]"
   - "[[sources/운전-너무-어려울때-설정-팁-1_f12923]]"
 tags:
-  - "product"
-  - "term"
+  - product
+  - term
 aliases:
-  - "GTA6"
-  - "GTA VI"
-  - "GTA 6"
+  - GTA6
+  - GTA VI
+  - GTA 6
 ---
 
 # Grand Theft Auto VI

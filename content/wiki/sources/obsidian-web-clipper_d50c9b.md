@@ -3,9 +3,9 @@ type: source
 created: 2026-12-09
 updated: 2026-12-09
 tags:
-  - "other"
+  - other
 aliases:
-  - "Obsidian Web Clipper"
+  - Obsidian Web Clipper
 contentHash: 2f-5ca31515
 linkHash: 2f-5ca31515
 source_file: "[[000.InBox/050.Utils/050.01.Obsidian/001.02.Plugin/Obsidian Web Clipper.md]]"

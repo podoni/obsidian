@@ -5,11 +5,11 @@ updated: 2026-12-08
 sources:
   - "[[sources/2026-12-08-텍스트-줄바꿈-및-링크-정리_3e73d2]]"
 tags:
-  - "term"
+  - term
 aliases:
-  - "Command Line Interface"
-  - "CLI"
-  - "커맨드 라인 인터페이스"
+  - Command Line Interface
+  - CLI
+  - 커맨드 라인 인터페이스
 generation_complete: true
 ---
 

@@ -5,9 +5,9 @@ updated: 2026-12-09
 sources:
   - "[[sources/tag-wrangler_f540ea]]"
 tags:
-  - "product"
+  - product
 aliases:
-  - "Tag Wrangler"
+  - Tag Wrangler
 generation_complete: true
 ---
 

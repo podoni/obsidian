@@ -5,11 +5,11 @@ updated: 2026-12-09
 sources:
   - "[[sources/smart-connections_5a7012]]"
 tags:
-  - "method"
+  - method
 aliases:
-  - "AI 기반 추천"
-  - "AI Recommendation"
-  - "인공지능 추천"
+  - AI 기반 추천
+  - AI Recommendation
+  - 인공지능 추천
 generation_complete: true
 ---
 

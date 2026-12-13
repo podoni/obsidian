@@ -5,10 +5,10 @@ updated: 2026-12-09
 sources:
   - "[[sources/gta6-신규-업데이트-930-087-001-패치-노트-11월-30일_0d7018]]"
 tags:
-  - "event"
+  - event
 aliases:
-  - "Missing Tourists"
-  - "실종된 관광객"
+  - Missing Tourists
+  - 실종된 관광객
 generation_complete: true
 ---
 
