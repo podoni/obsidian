@@ -40,4 +40,4 @@ generation_complete: true
 
 ## 출처 언급
 
-- "![[GTA6 팁 모음]]" — [[index|index]]
+- "![[GTA6 팁 모음ㅆ]]" — [[index|index]]

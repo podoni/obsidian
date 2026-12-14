@@ -100,6 +100,7 @@ SORT file.ctime DESC
 ````
 
 ### 여러 폴더 및 현재 노트 동시에 제외하기
+`-` 폴더 제외
 ````markdown
 ```dataview
 TABLE file.ctime AS "생성 시각", file.folder AS "폴더"

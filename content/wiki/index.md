@@ -134,7 +134,7 @@
 - [[concepts/macro|macro]] `aliases: Macro 타입, QuickAdd Macro` `source: quickadd_f80d86` - Macro는 여러 명령어들을 조합하여 하나의 처리 흐름을 형성할 수 있는 QuickAdd의 기능 타입입니다. 사용자 정의 스크립트를 포함하여 실행할 수 있으며, 시스템 명령어를 통
 - [[concepts/multi|multi]] `aliases: Multi 타입, Multi Type` `source: quickadd_f80d86` - Multi는 [[QuickAdd]]의 앞선 세 가지 타입인 [[Template]], [[Capture]], [[Macro]]를 체계적으로 관리하는 폴더 역할을 수행하는 타입입니다.
 - [[concepts/moc|moc]] `aliases: Map of Content, 주제별 목차 노트` `source: 지식-관리-방법론_e92cc0` - MOC(Map of Content)는 폴더 구조의 한계를 보완하기 위해 도입된 주제별 목차 노트 개념입니다. 노트가 많아졌을 때 폴더를 지나치게 세분화하는 대신 허브 역할을 하는 
-- [[concepts/index|index]] `aliases: 인덱스 홈` `source: index_0bb650` - 홈 페이지로서 [[GTA6 팁 모음]] 등의 문서를 참조하며, 관련 가이드와 정보에 쉽게 접근할 수 있도록 구성된 허브 역할을 하는 페이지입니다.
+- [[concepts/index|index]] `aliases: 인덱스 홈` `source: index_0bb650` - 홈 페이지로서 [[GTA6 팁 모음ㅆ]] 등의 문서를 참조하며, 관련 가이드와 정보에 쉽게 접근할 수 있도록 구성된 허브 역할을 하는 페이지입니다.
 - [[concepts/gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개|gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개]] `aliases: GTA6 옷 갈아입기 기능, GTA6 수배 지우기 팁, GTA6 Hidden Clothing Features` `source: gta6-범죄-후-내-차량-트렁크-없이-옷-갈아입는-숨겨진-기능-소개_19f5ba` - 본 개념은 [[GTA6]]에서 범죄 발생 시 차량 트렁크, 은신처, 또는 의류 매장까지 이동하지 않고도 현장에서 신속하게 의상을 변경하여 경찰의 수배 상태를 해제하거나 추적을 따돌
 - [[concepts/get_workspace_state|get_workspace_state]] `aliases: 워크스페이스 상태 조회, workspace state tool` `source: 2026-12-08-도구-호출-실패-및-에이전트-중지_184b2f` - `get_workspace_state`는 현재 워크스페이스의 상태와 열려 있는 파일 목록 등을 조회하기 위해 사용되는 도구 및 메서드이다. 에이전트가 현재 활성화된 문서의 상태를 
 - [[concepts/frontmatter|frontmatter]] `aliases: Front Matter, 프런트매터, 메타데이터 영역` `source: 2026-12-07-obsidian-필수-플러그인-줄바꿈-정리_940ab0` - 마크다운 문서 상단에 YAML 형식으로 작성되어 문서의 태그, 생성일, 발행 여부 등의 메타데이터를 정의하는 영역입니다.

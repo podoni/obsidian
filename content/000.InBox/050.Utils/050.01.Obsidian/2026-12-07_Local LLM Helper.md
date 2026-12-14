@@ -8,6 +8,11 @@ description: Use a local LLM server to augment your notes
 tags:
   - clippings
   - GTA6
+aliases: 
+publish: 
+related: 
+status: 
+type: 
 ---
 ## 로컬 LLM 도우미
 
