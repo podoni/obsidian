@@ -1448,3 +1448,13 @@ P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input
 [2026-12-14T15:09:55.800+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool read_file failed: Unsupported file type: . args: {"path":"100.Personal/110.Game/110.01.GTA6/GTA6 팁 모음"}
 [2026-12-14T15:09:55.802+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
 [2026-12-16T22:18:55.140+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after tool execution
+[2026-12-16T22:34:32.593+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after tool execution
+[2026-12-16T22:35:11.873+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after retry
+[2026-12-17T08:16:26.956+09:00] [ERROR] [Gemini Scribe] Failed to read file 000.InBox/Clippings/GTA6/GTA6 2026-12-15 공략·팁 정리.md: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+Error: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+    at async open (node:internal/original-fs/promises:1345:25)
+    at async Object.readFile (node:internal/original-fs/promises:2003:14)
+    at async o.read (app://obsidian.md/app.js:245:81769)
+    at async WD.buildFileContext (plugin:gemini-scribe:1778:348)
+    at async pD.assembleTurnRequest (plugin:gemini-scribe:1729:208)
+    at async pD.sendMessage (plugin:gemini-scribe:1719:2748)
