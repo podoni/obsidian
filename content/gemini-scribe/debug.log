@@ -1447,3 +1447,4 @@ P1: 429 Rate limit exceeded for model gemini-3.5-flash-lite (limit: 250000 input
     at async complete.executeWithRetry.shouldAbort (plugin:gemini-scribe:1482:25991)
 [2026-12-14T15:09:55.800+09:00] [WARN] [Gemini Scribe] [AgentLoop] Tool read_file failed: Unsupported file type: . args: {"path":"100.Personal/110.Game/110.01.GTA6/GTA6 팁 모음"}
 [2026-12-14T15:09:55.802+09:00] [WARN] [Gemini Scribe] [AgentLoop] Ending turn: a tool call failed and stopOnToolError is enabled
+[2026-12-16T22:18:55.140+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after tool execution
