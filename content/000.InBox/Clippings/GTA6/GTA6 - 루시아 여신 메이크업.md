@@ -27,4 +27,12 @@ status: inbox
 - 참고: 메이크업은 잠을 자거나 운동을 하면 지워질 수 있어 다시 살롱에서 적용해야 합니다.
 자세한 타임라인과 중요 장면 10컷은 첨부한 PDF에서 확인하실 수 있습니다.
 감사합니다.
-![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/4c4f3ecd63b3d7b179ad16c441f04562_MD5.pdf]]
+
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/2e2e9c66364f4e20bdf5e24338c936a4_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/9d91eb7238c9dcb89d24fbc5d5f91cb2_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/327a8d11b8a6aa2c85f422c92c90517a_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/79ee54a0e73f42f63f18557a9a04a3ed_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/5763be657e20365bc374f0a2c6c5ff53_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/d5677cb3a3c0823a8a803a8d3eb75233_MD5.webp]]
+![[000.InBox/Clippings/GTA6/_resources/GTA6 - 루시아 여신 메이크업/d9fd4e414fe5c907fa5309e145b6916f_MD5.webp]]
+
