@@ -1458,3 +1458,32 @@ Error: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_v
     at async WD.buildFileContext (plugin:gemini-scribe:1778:348)
     at async pD.assembleTurnRequest (plugin:gemini-scribe:1729:208)
     at async pD.sendMessage (plugin:gemini-scribe:1719:2748)
+[2026-12-18T09:49:19.480+09:00] [ERROR] [Gemini Scribe] Failed to read file 000.InBox/Clippings/GTA6/GTA6 2026-12-15 공략·팁 정리.md: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+Error: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+    at async open (node:internal/original-fs/promises:1345:25)
+    at async Object.readFile (node:internal/original-fs/promises:2003:14)
+    at async o.read (app://obsidian.md/app.js:245:81769)
+    at async WD.buildFileContext (plugin:gemini-scribe:1778:348)
+    at async pD.assembleTurnRequest (plugin:gemini-scribe:1729:208)
+    at async pD.sendMessage (plugin:gemini-scribe:1719:2748)
+[2026-12-18T09:49:31.536+09:00] [WARN] [Gemini Scribe] [AgentLoop] Model returned empty response after tool execution
+[2026-12-18T09:50:20.994+09:00] [ERROR] [Gemini Scribe] Failed to read file 000.InBox/Clippings/GTA6/GTA6 2026-12-15 공략·팁 정리.md: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+Error: ENOENT: no such file or directory, open 'C:\Users\knuh\Documents\podoni_valut\000.InBox\Clippings\GTA6\GTA6 2026-12-15 공략·팁 정리.md'
+    at async open (node:internal/original-fs/promises:1345:25)
+    at async Object.readFile (node:internal/original-fs/promises:2003:14)
+    at async o.read (app://obsidian.md/app.js:245:81769)
+    at async WD.buildFileContext (plugin:gemini-scribe:1778:348)
+    at async pD.assembleTurnRequest (plugin:gemini-scribe:1729:208)
+    at async pD.sendMessage (plugin:gemini-scribe:1719:2748)
+[2026-12-18T10:46:27.096+09:00] [WARN] [Gemini Scribe] [OllamaModelsService] Failed to fetch model list: net::ERR_CONNECTION_REFUSED
+Error: net::ERR_CONNECTION_REFUSED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[2026-12-21T11:25:44.858+09:00] [WARN] [Gemini Scribe] [OllamaModelsService] Failed to fetch model list: net::ERR_CONNECTION_REFUSED
+Error: net::ERR_CONNECTION_REFUSED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
+[2026-12-21T12:42:26.848+09:00] [WARN] [Gemini Scribe] [OllamaModelsService] Failed to fetch model list: net::ERR_CONNECTION_REFUSED
+Error: net::ERR_CONNECTION_REFUSED
+    at SimpleURLLoaderWrapper.<anonymous> (node:electron/js2c/browser_init:2:139478)
+    at SimpleURLLoaderWrapper.emit (node:events:514:28)
